@@ -1,0 +1,1759 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NGOẠI NGỮ QUỐC TẾ MỸ 6 • AIES — IELTS 4.0–5.0 Practice Portal</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            navy: { DEFAULT: '#1B365D', dark: '#122540', light: '#2A4E80' },
+            teal: { DEFAULT: '#006D77', dark: '#005158', light: '#E6F4F5' },
+            slatebg: '#F4F7FA',
+            emerald: { DEFAULT: '#10B981', light: '#ECFDF5' },
+            crimson: { DEFAULT: '#EF4444', light: '#FEF2F2' },
+            amber: { DEFAULT: '#F59E0B', light: '#FFFBEB', hl: '#FEF08A' }
+          },
+          fontFamily: {
+            sans: ['Inter', 'system-ui', 'sans-serif'],
+            display: ['Plus Jakarta Sans', 'Inter', 'sans-serif']
+          }
+        }
+      }
+    };
+  </script>
+  <style>
+    html { scroll-behavior: smooth; }
+    body { background-color: #F4F7FA; color: #1E293B; }
+    .ev-span {
+      transition: background-color 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+      border-radius: 4px;
+      padding: 1px 2px;
+    }
+    .ev-focus {
+      background-color: #E0F2FE;
+      box-shadow: 0 0 0 2px #7DD3FC;
+    }
+    .ev-highlighted {
+      background-color: #FEF08A !important;
+      color: #713F12 !important;
+      border-bottom: 2px solid #D97706 !important;
+      box-shadow: 0 0 0 2px #FCD34D !important;
+      font-weight: 600;
+    }
+    .ev-badge {
+      display: inline-block;
+      background: #D97706;
+      color: #fff;
+      font-size: 0.7rem;
+      font-weight: 700;
+      padding: 0 5px;
+      border-radius: 9999px;
+      margin-right: 3px;
+      vertical-align: middle;
+    }
+    .scroll-pane::-webkit-scrollbar { width: 7px; height: 7px; }
+    .scroll-pane::-webkit-scrollbar-track { background: #F1F5F9; border-radius: 8px; }
+    .scroll-pane::-webkit-scrollbar-thumb { background: #CBD5E1; border-radius: 8px; }
+    .scroll-pane::-webkit-scrollbar-thumb:hover { background: #94A3B8; }
+    .tab-panel { animation: fadeIn 0.22s ease; }
+    @keyframes fadeIn { from { opacity: 0; transform: translateY(4px); } to { opacity: 1; transform: translateY(0); } }
+    .q-card-active { border-color: #006D77 !important; box-shadow: 0 0 0 2px rgba(0,109,119,0.2); }
+    .teacher-only { display: none; }
+    body.teacher-unlocked .teacher-only { display: block; animation: fadeIn 0.25s ease; }
+  </style>
+</head>
+<body class="font-sans antialiased min-h-screen flex flex-col">
+
+  <!-- TOP HEADER & BRANDING -->
+  <header class="bg-navy text-white shadow-lg sticky top-0 z-40">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3">
+      <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-3">
+        <!-- Logo & Title -->
+        <div class="flex items-center gap-3.5">
+          <div class="shrink-0 bg-white rounded-2xl p-1 shadow-md border border-white/40">
+            <svg width="82" height="56" viewBox="0 0 220 150" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="AIES American International School Logo">
+              <defs>
+                <path id="topArc" d="M 24 80 A 86 60 0 0 1 196 80" />
+                <clipPath id="globeClip"><ellipse cx="110" cy="75" rx="76" ry="48" /></clipPath>
+                <clipPath id="bottomRibbonClip"><ellipse cx="110" cy="75" rx="105" ry="70" /></clipPath>
+              </defs>
+              <ellipse cx="110" cy="75" rx="106" ry="71" fill="#181B5A" stroke="#FFFFFF" stroke-width="2" />
+              <ellipse cx="110" cy="75" rx="76" ry="48" fill="#FFFFFF" />
+              <g clip-path="url(#globeClip)">
+                <path d="M52 46 C64 42, 78 46, 82 58 C84 66, 75 74, 70 86 C64 98, 56 105, 50 96 C46 86, 54 76, 46 66 Z" fill="#2E4735" />
+                <path d="M104 38 C126 34, 152 38, 166 52 C174 62, 168 78, 158 84 C146 90, 140 78, 132 88 C126 98, 118 112, 108 106 C100 98, 106 82, 98 70 C92 58, 96 42, 104 38 Z" fill="#2E4735" />
+                <path d="M150 92 C160 88, 174 92, 176 102 C174 110, 160 112, 152 104 Z" fill="#2E4735" />
+                <path d="M34 75 H186 M40 58 H180 M40 92 H180 M52 42 H168 M52 108 H168" stroke="#1E293B" stroke-width="1" stroke-opacity="0.7" />
+                <ellipse cx="110" cy="75" rx="22" ry="48" stroke="#1E293B" stroke-width="1" stroke-opacity="0.7" fill="none" />
+                <ellipse cx="110" cy="75" rx="46" ry="48" stroke="#1E293B" stroke-width="1" stroke-opacity="0.7" fill="none" />
+                <ellipse cx="110" cy="75" rx="64" ry="48" stroke="#1E293B" stroke-width="1" stroke-opacity="0.7" fill="none" />
+                <line x1="110" y1="27" x2="110" y2="123" stroke="#1E293B" stroke-width="1" stroke-opacity="0.7" />
+              </g>
+              <text fill="#FFFFFF" font-family="Plus Jakarta Sans, Arial, sans-serif" font-weight="800" font-size="13.5" letter-spacing="0.8">
+                <textPath href="#topArc" startOffset="50%" text-anchor="middle">AMERICAN INTERNATIONAL SCHOOL</textPath>
+              </text>
+              <text x="110" y="92" text-anchor="middle" font-family="Plus Jakarta Sans, Impact, sans-serif" font-weight="900" font-size="52" fill="#B91C1C" stroke="#FFFFFF" stroke-width="4" paint-order="stroke">AIES</text>
+              <g clip-path="url(#bottomRibbonClip)">
+                <path d="M12 106 Q110 132 208 106 L208 118 Q110 144 12 118 Z" fill="#FFFFFF" />
+                <path d="M10 112 Q60 128 110 126 L110 150 L10 150 Z" fill="#DA251D" />
+                <polygon points="62,126 64.5,133 72,133 66,137.5 68.5,144.5 62,140 55.5,144.5 58,137.5 52,133 59.5,133" fill="#FACC15" />
+                <path d="M110 126 Q160 128 210 112 L210 150 L110 150 Z" fill="#FFFFFF" />
+                <path d="M110 126 H210 V131 H110 Z M110 135 H210 V140 H110 Z M110 144 H210 V149 H110 Z" fill="#B91C1C" />
+                <path d="M110 126 L158 122 L158 140 L110 140 Z" fill="#1E1B4B" />
+                <g fill="#FFFFFF">
+                  <circle cx="118" cy="129" r="1.3"/><circle cx="128" cy="129" r="1.3"/><circle cx="138" cy="128" r="1.3"/><circle cx="148" cy="127" r="1.3"/>
+                  <circle cx="123" cy="133" r="1.3"/><circle cx="133" cy="133" r="1.3"/><circle cx="143" cy="132" r="1.3"/><circle cx="153" cy="131" r="1.3"/>
+                  <circle cx="118" cy="137" r="1.3"/><circle cx="128" cy="137" r="1.3"/><circle cx="138" cy="136" r="1.3"/><circle cx="148" cy="136" r="1.3"/>
+                </g>
+              </g>
+            </svg>
+          </div>
+          <div>
+            <h1 class="font-display font-extrabold text-lg sm:text-xl tracking-tight leading-tight text-white">
+              NGOẠI NGỮ QUỐC TẾ MỸ 6 <span class="text-amber-400">• AIES</span>
+            </h1>
+            <p class="text-xs sm:text-sm text-blue-100 font-medium">
+              IELTS 4.0 – 5.0 Practice Portal • Instructor: <span class="text-white font-semibold">Mr. Thành Long</span>
+            </p>
+          </div>
+        </div>
+
+        <!-- Student Live Stats Bar -->
+        <div class="flex flex-wrap items-center gap-2 bg-navy-dark/70 border border-white/15 rounded-xl px-3 py-2 text-xs sm:text-sm">
+          <div class="flex items-center gap-1.5">
+            <span class="text-blue-200">Học sinh:</span>
+            <span id="headerStudentName" class="font-bold text-amber-300">Chưa nhập tên</span>
+          </div>
+          <span class="text-white/30">|</span>
+          <div class="flex items-center gap-1.5">
+            <span class="text-blue-200">Lượt làm:</span>
+            <span id="headerAttempts" class="font-bold text-white">0</span>
+          </div>
+          <span class="text-white/30">|</span>
+          <div class="flex items-center gap-1.5">
+            <span class="text-blue-200">Điểm cao nhất:</span>
+            <span id="headerBestScore" class="font-bold text-emerald-400">0%</span>
+          </div>
+          <button onclick="openLoginModal()" class="ml-1 bg-white/15 hover:bg-white/25 text-white px-2.5 py-1 rounded-lg font-semibold transition text-xs cursor-pointer">
+            Đổi tên
+          </button>
+          <button id="teacherModeBtn" onclick="openTeacherModal()" class="bg-amber-500/20 hover:bg-amber-500/35 border border-amber-400/50 text-amber-200 px-2.5 py-1 rounded-lg font-bold transition text-xs cursor-pointer">
+            🔒 Giáo viên
+          </button>
+          <button onclick="switchTab('tracker')" class="bg-teal hover:bg-teal-dark text-white px-2.5 py-1 rounded-lg font-semibold transition text-xs cursor-pointer">
+            Lịch sử
+          </button>
+        </div>
+      </div>
+
+      <!-- TAB NAVIGATION -->
+      <nav class="flex gap-1.5 sm:gap-2 overflow-x-auto mt-3 pb-0.5 -mb-0.5" role="tablist">
+        <button data-tab="vocab" onclick="switchTab('vocab')" class="tab-btn whitespace-nowrap px-3.5 sm:px-4 py-2 rounded-t-xl font-semibold text-xs sm:text-sm transition cursor-pointer bg-slatebg text-navy">
+          📚 Từ Vựng (Vocabulary)
+        </button>
+        <button data-tab="reading" onclick="switchTab('reading')" class="tab-btn whitespace-nowrap px-3.5 sm:px-4 py-2 rounded-t-xl font-semibold text-xs sm:text-sm transition cursor-pointer bg-white/10 text-blue-100 hover:bg-white/20">
+          📖 Reading (Đọc Hiểu)
+        </button>
+        <button data-tab="listening" onclick="switchTab('listening')" class="tab-btn whitespace-nowrap px-3.5 sm:px-4 py-2 rounded-t-xl font-semibold text-xs sm:text-sm transition cursor-pointer bg-white/10 text-blue-100 hover:bg-white/20">
+          🎧 Listening (Nghe Hiểu)
+        </button>
+        <button data-tab="writing" onclick="switchTab('writing')" class="tab-btn whitespace-nowrap px-3.5 sm:px-4 py-2 rounded-t-xl font-semibold text-xs sm:text-sm transition cursor-pointer bg-white/10 text-blue-100 hover:bg-white/20">
+          ✍️ Writing (Viết Luận)
+        </button>
+        <button data-tab="tracker" onclick="switchTab('tracker')" class="tab-btn whitespace-nowrap px-3.5 sm:px-4 py-2 rounded-t-xl font-semibold text-xs sm:text-sm transition cursor-pointer bg-white/10 text-blue-100 hover:bg-white/20">
+          📊 Bảng Điểm &amp; Lịch Sử
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <!-- STUDENT NAME LOGIN MODAL -->
+  <div id="loginModal" class="fixed inset-0 bg-navy-dark/70 backdrop-blur-sm z-50 hidden items-center justify-center p-4">
+    <div class="bg-white rounded-2xl shadow-2xl max-w-md w-full p-6 sm:p-7 border border-slate-200">
+      <div class="flex items-center gap-3 mb-4">
+        <div class="w-11 h-11 rounded-xl bg-teal-light text-teal flex items-center justify-center text-2xl font-bold">👋</div>
+        <div>
+          <h2 class="font-display font-extrabold text-lg text-navy">Chào mừng đến với AIES!</h2>
+          <p class="text-xs text-slate-500">Ngoại Ngữ Quốc Tế Mỹ 6 • Mr. Thành Long</p>
+        </div>
+      </div>
+      <p class="text-sm text-slate-600 mb-4 leading-relaxed">
+        Vui lòng nhập <strong>họ và tên</strong> của em để hệ thống tự động lưu <strong>số lần làm bài</strong>, <strong>điểm số</strong> và <strong>lịch sử học tập</strong> trên trình duyệt này.
+      </p>
+      <input id="studentNameInput" type="text" placeholder="Nhập họ và tên học sinh..."
+        class="w-full px-4 py-3 rounded-xl border-2 border-slate-200 focus:border-teal focus:outline-none text-sm font-medium mb-3"
+        onkeydown="if(event.key==='Enter') saveStudentName()" />
+      <p id="loginError" class="text-xs text-crimson font-semibold mb-3 hidden">⚠️ Vui lòng nhập họ và tên để bắt đầu!</p>
+      <button onclick="saveStudentName()" class="w-full bg-navy hover:bg-navy-light text-white font-bold py-3 rounded-xl transition cursor-pointer shadow-md">
+        Bắt đầu học &amp; Lưu tiến độ →
+      </button>
+    </div>
+  </div>
+
+  <!-- TEACHER MODE PIN MODAL -->
+  <div id="teacherModal" class="fixed inset-0 bg-navy-dark/70 backdrop-blur-sm z-50 hidden items-center justify-center p-4">
+    <div class="bg-white rounded-2xl shadow-2xl max-w-sm w-full p-6 border border-slate-200">
+      <div class="flex items-center justify-between mb-3">
+        <div class="flex items-center gap-2.5">
+          <div class="w-10 h-10 rounded-xl bg-amber-100 text-amber-700 flex items-center justify-center text-xl">🔒</div>
+          <div>
+            <h2 class="font-display font-extrabold text-base text-navy">Chế độ Giáo viên (Teacher Mode)</h2>
+            <p class="text-[11px] text-slate-500">Chỉ mở khóa Ghi chú sư phạm &amp; Hướng dẫn chấm</p>
+          </div>
+        </div>
+        <button onclick="closeTeacherModal()" class="text-slate-400 hover:text-slate-700 text-lg font-bold cursor-pointer">✕</button>
+      </div>
+      <div id="teacherLockedForm">
+        <p class="text-xs text-slate-600 mb-3 leading-relaxed">
+          Nhập mã PIN giáo viên để hiện <strong>Ghi chú sư phạm</strong>, <strong>bẫy học sinh hay mắc</strong>, và <strong>checklist chấm Writing</strong>. (Đáp án và bài mẫu vẫn mở công khai cho học sinh tự đối chiếu.)
+        </p>
+        <input id="teacherPinInput" type="password" placeholder="Nhập mã PIN giáo viên..."
+          class="w-full px-4 py-2.5 rounded-xl border-2 border-slate-200 focus:border-amber-500 focus:outline-none text-sm font-bold tracking-widest mb-2"
+          onkeydown="if(event.key==='Enter') verifyTeacherPin()" />
+        <p id="teacherPinError" class="text-xs text-crimson font-semibold mb-2 hidden">⚠️ Mã PIN không đúng. Vui lòng thử lại!</p>
+        <button onclick="verifyTeacherPin()" class="w-full bg-amber-500 hover:bg-amber-600 text-white font-bold py-2.5 rounded-xl transition cursor-pointer shadow-sm">
+          Mở khóa Ghi chú Giáo viên
+        </button>
+      </div>
+      <div id="teacherUnlockedInfo" class="hidden space-y-3">
+        <div class="p-3 rounded-xl bg-emerald-light border border-emerald text-emerald-800 text-xs font-semibold">
+          ✅ Chế độ Giáo viên đang BẬT. Các hộp <strong>“Ghi chú Giáo viên”</strong> màu tím đã hiển thị trong tab Reading, Listening và Writing.
+        </div>
+        <button onclick="lockTeacherMode()" class="w-full bg-slate-200 hover:bg-slate-300 text-slate-700 font-bold py-2.5 rounded-xl transition cursor-pointer text-sm">
+          🔒 Khóa lại (Về giao diện Học sinh)
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- TOAST NOTIFICATION -->
+  <div id="toast" class="fixed bottom-5 right-5 z-50 hidden bg-navy text-white px-4 py-3 rounded-xl shadow-xl text-sm font-semibold border-l-4 border-emerald"></div>
+
+  <!-- MAIN CONTENT AREA -->
+  <main class="flex-1 max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-6">
+
+    <!-- =========================================================
+         TAB 1: TỪ VỰNG (VOCABULARY) & KIỂM TRA TỪ
+         ========================================================= -->
+    <section id="tab-vocab" class="tab-panel">
+      <div class="bg-white rounded-2xl shadow-sm border border-slate-200 p-5 mb-6">
+        <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-4">
+          <div>
+            <h2 class="font-display font-extrabold text-xl text-navy">📚 Kho Từ Vựng Trọng Tâm (IELTS 4.0–5.0)</h2>
+            <p class="text-sm text-slate-500 mt-1">
+              Nhấn <strong>UK (Anh-Anh)</strong> hoặc <strong>US (Anh-Mỹ)</strong> để nghe phát âm chuẩn kèm phiên âm IPA và ví dụ trích trực tiếp từ bài đọc / nghe.
+            </p>
+          </div>
+          <div class="flex gap-2">
+            <button id="vocabModeCardsBtn" onclick="setVocabMode('cards')" class="px-4 py-2 rounded-xl font-bold text-sm bg-teal text-white shadow-sm cursor-pointer transition">
+              Thẻ từ vựng (<span id="vocabTotalCount">0</span>)
+            </button>
+            <button id="vocabModeQuizBtn" onclick="setVocabMode('quiz')" class="px-4 py-2 rounded-xl font-bold text-sm bg-amber-100 text-amber-900 hover:bg-amber-200 cursor-pointer transition">
+              🧪 Kiểm tra từ vựng (10 câu)
+            </button>
+          </div>
+        </div>
+        <div id="vocabFilters" class="flex flex-wrap gap-2 mt-4 pt-4 border-t border-slate-100"></div>
+      </div>
+
+      <div id="vocabCardsView" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4"></div>
+
+      <div id="vocabQuizView" class="hidden">
+        <div class="bg-white rounded-2xl shadow-sm border border-slate-200 p-5 sm:p-6">
+          <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3 mb-5 pb-4 border-b border-slate-100">
+            <div>
+              <h3 class="font-display font-extrabold text-lg text-navy">🧪 Kiểm Tra Từ Vựng — IELTS 4.0–5.0</h3>
+              <p class="text-sm text-slate-500">10 câu trắc nghiệm ngữ nghĩa. Điểm sẽ tự động lưu vào Bảng Điểm.</p>
+            </div>
+            <button onclick="generateVocabQuiz()" class="px-3.5 py-2 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-700 text-xs font-bold cursor-pointer transition">
+              🔄 Đề mới
+            </button>
+          </div>
+          <div id="vocabQuizContainer" class="space-y-4"></div>
+          <div class="mt-6 flex flex-wrap items-center gap-3">
+            <button onclick="checkVocabQuiz()" class="px-6 py-3 rounded-xl bg-teal hover:bg-teal-dark text-white font-bold text-sm shadow-md cursor-pointer transition">
+              ✅ Kiểm tra đáp án
+            </button>
+            <button onclick="generateVocabQuiz()" class="px-5 py-3 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-700 font-bold text-sm cursor-pointer transition">
+              Làm lại
+            </button>
+            <div id="vocabQuizScoreBadge" class="hidden px-4 py-2 rounded-xl font-bold text-sm"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         TAB 2: READING (ĐỌC HIỂU) — SPLIT SCREEN & HIGHLIGHT
+         ========================================================= -->
+    <section id="tab-reading" class="tab-panel hidden">
+      <div class="bg-white rounded-2xl shadow-sm border border-slate-200 p-4 mb-5">
+        <div class="flex flex-wrap gap-2" id="readingSelector"></div>
+      </div>
+
+      <div class="bg-amber-light border border-amber-300 border-l-4 border-l-amber-500 rounded-2xl p-4 mb-5">
+        <button onclick="toggleElement('readingTipsBody')" class="w-full flex items-center justify-between text-left cursor-pointer">
+          <span class="font-display font-extrabold text-sm sm:text-base text-amber-900" id="readingTipsTitle">💡 Tips làm dạng bài (Tiếng Việt)</span>
+          <span class="text-xs font-bold text-amber-800 bg-amber-200/70 px-2.5 py-1 rounded-lg">Ẩn / Hiện</span>
+        </button>
+        <div id="readingTipsBody" class="mt-3 text-sm text-amber-950 space-y-1.5 leading-relaxed"></div>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-5 items-start">
+        <div class="lg:col-span-6 bg-white rounded-2xl shadow-sm border border-slate-200 overflow-hidden lg:sticky lg:top-32">
+          <div class="bg-navy text-white px-5 py-3 flex items-center justify-between">
+            <div>
+              <h3 id="passageTitle" class="font-display font-bold text-base">Passage Title</h3>
+              <p id="passageSubtitle" class="text-xs text-blue-200 italic"></p>
+            </div>
+            <span id="passageRefBadge" class="text-[11px] bg-white/15 px-2.5 py-1 rounded-lg font-semibold whitespace-nowrap"></span>
+          </div>
+          <div id="passageIllustration" class="w-full border-b border-slate-200 bg-slate-50 overflow-hidden"></div>
+          <div id="passageBody" class="p-5 text-[15px] leading-7 text-slate-700 scroll-pane lg:max-h-[55vh] lg:overflow-y-auto space-y-3.5 text-justify"></div>
+        </div>
+
+        <div class="lg:col-span-6 bg-white rounded-2xl shadow-sm border border-slate-200 overflow-hidden">
+          <div class="bg-teal text-white px-5 py-3 flex items-center justify-between">
+            <div>
+              <h3 id="questionsHeader" class="font-display font-bold text-base">Questions</h3>
+              <p id="questionsInstruction" class="text-xs text-teal-light"></p>
+            </div>
+            <span id="readingScoreTop" class="hidden text-xs font-extrabold px-2.5 py-1 rounded-lg bg-white text-navy"></span>
+          </div>
+          <div id="questionsBody" class="p-5 space-y-4"></div>
+          <div class="px-5 py-4 bg-slate-50 border-t border-slate-200 flex flex-wrap items-center gap-3">
+            <button onclick="checkReadingAnswers()" class="px-5 py-2.5 rounded-xl bg-teal hover:bg-teal-dark text-white font-bold text-sm shadow-sm cursor-pointer transition">
+              ✅ Kiểm tra đáp án &amp; Highlight dẫn chứng
+            </button>
+            <button onclick="resetCurrentReading()" class="px-4 py-2.5 rounded-xl bg-slate-200 hover:bg-slate-300 text-slate-700 font-bold text-sm cursor-pointer transition">
+              🔄 Làm lại (Reset)
+            </button>
+            <span id="readingResultMsg" class="text-sm font-bold"></span>
+          </div>
+          <div id="readingTeacherNote" class="teacher-only mx-5 mb-5 p-4 rounded-xl bg-purple-50 border border-purple-200 border-l-4 border-l-purple-600 text-xs sm:text-sm text-purple-950 space-y-1.5"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         TAB 3: LISTENING (NGHE HIỂU) — TRACK 03 & TRACK 27
+         ========================================================= -->
+    <section id="tab-listening" class="tab-panel hidden space-y-5">
+      <!-- Listening Selector -->
+      <div class="bg-white rounded-2xl shadow-sm border border-slate-200 p-4 flex flex-wrap gap-2">
+        <button id="lBtn-dubai" onclick="switchListening('dubai')" class="px-4 py-2 rounded-xl text-xs sm:text-sm font-bold bg-navy text-white shadow-sm cursor-pointer transition">
+          🏢 Listening 1: Dubai Palm Apartments (Track 03 — p. 10)
+        </button>
+        <button id="lBtn-animal" onclick="switchListening('animal')" class="px-4 py-2 rounded-xl text-xs sm:text-sm font-bold bg-slate-100 text-slate-700 hover:bg-slate-200 cursor-pointer transition">
+          🦅 Listening 2: Animal World (Track 27 — Unit 5)
+        </button>
+      </div>
+
+      <!-- LISTENING 1: DUBAI PALM APARTMENTS (TRACK 03) -->
+      <div id="listening-dubai" class="space-y-5">
+        <div class="bg-amber-light border border-amber-300 border-l-4 border-l-amber-500 rounded-2xl p-4">
+          <button onclick="toggleElement('dubaiTipsBody')" class="w-full flex items-center justify-between text-left cursor-pointer">
+            <span class="font-display font-extrabold text-sm sm:text-base text-amber-900">💡 Tips làm dạng bài Form Completion (Listening — Tiếng Việt)</span>
+            <span class="text-xs font-bold text-amber-800 bg-amber-200/70 px-2.5 py-1 rounded-lg">Ẩn / Hiện</span>
+          </button>
+          <ul id="dubaiTipsBody" class="mt-3 text-sm text-amber-950 list-disc pl-5 space-y-1.5 leading-relaxed">
+            <li><strong>Nghe kỹ đánh vần &amp; con số:</strong> Tên riêng (<em>Name</em>, <em>Address</em>) và số điện thoại (<em>Telephone number</em>) luôn được người nói đọc chậm hoặc đánh vần từng chữ cái.</li>
+            <li><strong>Đoán trước loại thông tin:</strong> Ví dụ (4) là ngày tháng (<em>number</em>), (6) là số tiền (<em>euros</em>), (7)–(10) là tiện ích căn hộ (<em>noun/adjective</em>).</li>
+            <li><strong>Giới hạn từ:</strong> Đề yêu cầu <strong>NO MORE THAN TWO WORDS AND/OR A NUMBER</strong>.</li>
+          </ul>
+        </div>
+
+        <div class="bg-white rounded-2xl shadow-sm border border-slate-200 overflow-hidden">
+          <!-- Detailed Hand-Crafted Coastal Resort Apartment SVG Illustration -->
+          <div class="w-full border-b border-slate-200 overflow-hidden">
+            <svg viewBox="0 0 800 180" class="w-full h-auto max-h-48 block" xmlns="http://www.w3.org/2000/svg" aria-label="Dubai Palm Apartments Coastal Resort">
+              <defs>
+                <linearGradient id="dubaiSky" x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0%" stop-color="#0284C7"/>
+                  <stop offset="65%" stop-color="#7DD3FC"/>
+                  <stop offset="100%" stop-color="#E0F2FE"/>
+                </linearGradient>
+                <linearGradient id="dubaiSea" x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0%" stop-color="#0EA5E9"/>
+                  <stop offset="100%" stop-color="#0369A1"/>
+                </linearGradient>
+                <linearGradient id="aptWall" x1="0" y1="0" x2="1" y2="0">
+                  <stop offset="0%" stop-color="#FEF3C7"/>
+                  <stop offset="100%" stop-color="#FDE68A"/>
+                </linearGradient>
+              </defs>
+              <rect width="800" height="125" fill="url(#dubaiSky)"/>
+              <!-- Soft Clouds -->
+              <path d="M90 42 C90 30, 112 24, 126 32 C136 22, 160 26, 164 40 C176 40, 180 54, 166 56 H92 C78 56, 78 42, 90 42 Z" fill="#FFFFFF" opacity="0.88"/>
+              <path d="M530 34 C530 24, 548 20, 560 26 C572 18, 594 22, 598 34 C608 34, 612 46, 598 48 H532 C520 48, 520 34, 530 34 Z" fill="#FFFFFF" opacity="0.8"/>
+              <!-- Warm Sun -->
+              <circle cx="705" cy="46" r="26" fill="#FDE047"/>
+              <circle cx="705" cy="46" r="34" fill="#FEF08A" opacity="0.35"/>
+              <!-- Ocean -->
+              <rect y="112" width="800" height="44" fill="url(#dubaiSea)"/>
+              <path d="M0 124 Q80 119 160 124 T320 124 T480 124 T640 124 T800 124" stroke="#BAE6FD" stroke-width="1.8" fill="none" opacity="0.65"/>
+              <path d="M40 138 Q120 133 200 138 T360 138 T520 138 T680 138" stroke="#E0F2FE" stroke-width="1.5" fill="none" opacity="0.5"/>
+              <!-- Beach & Promenade -->
+              <path d="M0 144 Q220 132 460 146 T800 140 V180 H0 Z" fill="#F5DEB3"/>
+              <rect y="156" width="800" height="24" fill="#CBD5E1"/>
+              <!-- Parking Lane Stripes -->
+              <path d="M620 156 L640 180 M685 156 L705 180 M750 156 L770 180" stroke="#FFFFFF" stroke-width="3" opacity="0.85"/>
+              <!-- Parked Blue Car -->
+              <g transform="translate(646,143)">
+                <rect x="6" y="8" width="44" height="12" rx="4" fill="#1B365D"/>
+                <path d="M14 8 L20 0 H36 L44 8 Z" fill="#2A4E80"/>
+                <rect x="20" y="2" width="9" height="5" rx="1" fill="#BAE6FD"/>
+                <rect x="31" y="2" width="9" height="5" rx="1" fill="#BAE6FD"/>
+                <circle cx="15" cy="20" r="4.5" fill="#1E293B"/><circle cx="15" cy="20" r="2" fill="#CBD5E1"/>
+                <circle cx="40" cy="20" r="4.5" fill="#1E293B"/><circle cx="40" cy="20" r="2" fill="#CBD5E1"/>
+              </g>
+              <!-- Luxury Resort Apartment Building -->
+              <g transform="translate(210,34)">
+                <rect x="0" y="18" width="290" height="106" rx="4" fill="url(#aptWall)" stroke="#D97706" stroke-width="1.5"/>
+                <rect x="-8" y="10" width="306" height="10" rx="3" fill="#B45309"/>
+                <rect x="35" y="0" width="220" height="12" rx="3" fill="#D97706"/>
+                <!-- Balconies & Sliding Glass Doors Row 1 -->
+                <g fill="#0369A1" opacity="0.85">
+                  <rect x="18" y="34" width="52" height="30" rx="2"/><rect x="86" y="34" width="52" height="30" rx="2"/>
+                  <rect x="154" y="34" width="52" height="30" rx="2"/><rect x="222" y="34" width="52" height="30" rx="2"/>
+                </g>
+                <g fill="none" stroke="#FFFFFF" stroke-width="2">
+                  <rect x="14" y="54" width="60" height="12" rx="1"/><rect x="82" y="54" width="60" height="12" rx="1"/>
+                  <rect x="150" y="54" width="60" height="12" rx="1"/><rect x="218" y="54" width="60" height="12" rx="1"/>
+                </g>
+                <!-- Balconies & Sliding Glass Doors Row 2 -->
+                <g fill="#0284C7" opacity="0.85">
+                  <rect x="18" y="78" width="52" height="30" rx="2"/><rect x="86" y="78" width="52" height="30" rx="2"/>
+                  <rect x="154" y="78" width="52" height="30" rx="2"/><rect x="222" y="78" width="52" height="30" rx="2"/>
+                </g>
+                <g fill="none" stroke="#FFFFFF" stroke-width="2">
+                  <rect x="14" y="98" width="60" height="12" rx="1"/><rect x="82" y="98" width="60" height="12" rx="1"/>
+                  <rect x="150" y="98" width="60" height="12" rx="1"/><rect x="218" y="98" width="60" height="12" rx="1"/>
+                </g>
+                <!-- Main Arch Entrance -->
+                <path d="M126 124 V108 A19 19 0 0 1 164 108 V124 Z" fill="#1B365D"/>
+              </g>
+              <!-- Detailed Palm Trees Left -->
+              <g transform="translate(145,156)">
+                <path d="M0 0 Q-10 -46 -4 -86" stroke="#78350F" stroke-width="9" fill="none" stroke-linecap="round"/>
+                <path d="M-4 -86 Q-38 -102 -56 -80 Q-32 -88 -4 -86" fill="#15803D"/>
+                <path d="M-4 -86 Q-26 -122 -4 -116 Q-10 -100 -4 -86" fill="#16A34A"/>
+                <path d="M-4 -86 Q28 -116 48 -94 Q24 -96 -4 -86" fill="#15803D"/>
+                <path d="M-4 -86 Q34 -88 46 -64 Q22 -76 -4 -86" fill="#22C55E"/>
+                <path d="M-4 -86 Q-24 -76 -36 -54 Q-16 -66 -4 -86" fill="#16A34A"/>
+              </g>
+              <!-- Detailed Palm Tree Right -->
+              <g transform="translate(555,156)">
+                <path d="M0 0 Q10 -42 6 -78" stroke="#78350F" stroke-width="8" fill="none" stroke-linecap="round"/>
+                <path d="M6 -78 Q-28 -94 -42 -72 Q-20 -80 6 -78" fill="#16A34A"/>
+                <path d="M6 -78 Q4 -112 24 -104 Q14 -92 6 -78" fill="#15803D"/>
+                <path d="M6 -78 Q38 -96 52 -74 Q28 -80 6 -78" fill="#22C55E"/>
+                <path d="M6 -78 Q28 -64 38 -48 Q20 -58 6 -78" fill="#15803D"/>
+              </g>
+              <!-- Label Pill -->
+              <rect x="24" y="18" width="212" height="30" rx="15" fill="#1B365D" opacity="0.92"/>
+              <text x="130" y="38" text-anchor="middle" fill="#FFFFFF" font-family="Plus Jakarta Sans,sans-serif" font-weight="800" font-size="11.5" letter-spacing="0.5">DUBAI PALM APARTMENTS</text>
+            </svg>
+          </div>
+
+          <div class="p-5">
+            <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-4 mb-4">
+              <div>
+                <h2 class="font-display font-extrabold text-xl text-navy">🏢 Dubai Palm Apartments — Form Completion (Track 03)</h2>
+                <p class="text-sm text-slate-500 mt-0.5">Complete IELTS Bands 4–5 • Unit 1, page 10 • Exercise 5 (Track 03)</p>
+              </div>
+              <a href="https://www.liveworksheets.com/worksheet/en/esl-listening/1131957" target="_blank" rel="noopener noreferrer"
+                class="inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-navy hover:bg-navy-light text-white font-bold text-xs sm:text-sm shadow-sm transition">
+                📝 Mở Worksheet trên Liveworksheets
+              </a>
+            </div>
+
+            <!-- Teacher MP3 Uploader for Track 03 -->
+            <div class="bg-teal-light/60 rounded-xl p-4 border border-teal/20 mb-5">
+              <p class="text-xs font-extrabold text-teal uppercase tracking-wider mb-1">🎙️ Dành cho Giáo viên (Chèn file MP3 Track 03)</p>
+              <p class="text-xs text-slate-600 mb-3">Thầy/Cô chọn file audio <strong>Track 03 (Dubai Palm Apartments)</strong> từ máy tính để phát trực tiếp cho lớp:</p>
+              <input type="file" accept="audio/*" onchange="loadAudioFile(event, 'dubaiAudioPlayer')"
+                class="block w-full text-xs text-slate-600 file:mr-3 file:py-2 file:px-3 file:rounded-lg file:border-0 file:text-xs file:font-bold file:bg-teal file:text-white hover:file:bg-teal-dark cursor-pointer" />
+              <audio id="dubaiAudioPlayer" controls class="w-full mt-3 hidden rounded-lg"></audio>
+            </div>
+
+            <!-- Interactive Form Completion -->
+            <div class="border-2 border-navy/20 rounded-2xl p-5 bg-slate-50/70">
+              <div class="flex flex-wrap items-center justify-between gap-2 pb-3 mb-4 border-b border-slate-200">
+                <div>
+                  <h3 class="font-display font-extrabold text-lg text-navy">DUBAI PALM APARTMENTS</h3>
+                  <p class="text-xs text-slate-600">Write <strong>NO MORE THAN TWO WORDS AND/OR A NUMBER</strong> for each answer.</p>
+                </div>
+                <span id="dubaiScoreBadge" class="hidden px-3 py-1.5 rounded-xl font-extrabold text-sm"></span>
+              </div>
+
+              <div class="grid grid-cols-1 md:grid-cols-2 gap-3.5 text-sm">
+                <div class="p-3 rounded-xl bg-white border border-slate-200">
+                  <span class="text-slate-500 text-xs font-semibold block">Enquiry taken by:</span>
+                  <strong class="text-navy italic">Amanda</strong>
+                </div>
+                <div class="p-3 rounded-xl bg-white border border-slate-200">
+                  <label class="text-navy font-bold text-xs block mb-1">1. Name:</label>
+                  <input data-dq="1" type="text" placeholder="(1)" class="d-input w-full px-3 py-1.5 border border-slate-300 rounded-lg focus:border-teal focus:outline-none font-semibold" />
+                  <div id="dfb-1" class="text-xs mt-1"></div>
+                </div>
+                <div class="p-3 rounded-xl bg-white border border-slate-200">
+                  <label class="text-navy font-bold text-xs block mb-1">2. Address:</label>
+                  <div class="flex items-center gap-2">
+                    <span class="font-semibold text-slate-700">37</span>
+                    <input data-dq="2" type="text" placeholder="(2)" class="d-input flex-1 px-3 py-1.5 border border-slate-300 rounded-lg focus:border-teal focus:outline-none font-semibold" />
+                    <span class="font-semibold text-slate-700">, Vienna</span>
+                  </div>
+                  <div id="dfb-2" class="text-xs mt-1"></div>
+                </div>
+                <div class="p-3 rounded-xl bg-white border border-slate-200">
+                  <label class="text-navy font-bold text-xs block mb-1">3. Telephone number:</label>
+                  <input data-dq="3" type="text" placeholder="(3)" class="d-input w-full px-3 py-1.5 border border-slate-300 rounded-lg focus:border-teal focus:outline-none font-semibold" />
+                  <div id="dfb-3" class="text-xs mt-1"></div>
+                </div>
+                <div class="p-3 rounded-xl bg-white border border-slate-200">
+                  <span class="text-slate-500 text-xs font-semibold block">Number of people:</span>
+                  <strong class="text-navy italic">four</strong>
+                </div>
+                <div class="p-3 rounded-xl bg-white border border-slate-200">
+                  <label class="text-navy font-bold text-xs block mb-1">4. Starting date:</label>
+                  <div class="flex items-center gap-2">
+                    <input data-dq="4" type="text" placeholder="(4)" class="d-input w-32 px-3 py-1.5 border border-slate-300 rounded-lg focus:border-teal focus:outline-none font-semibold" />
+                    <span class="font-semibold text-slate-700">January</span>
+                  </div>
+                  <div id="dfb-4" class="text-xs mt-1"></div>
+                </div>
+                <div class="p-3 rounded-xl bg-white border border-slate-200">
+                  <label class="text-navy font-bold text-xs block mb-1">5. Length of stay:</label>
+                  <input data-dq="5" type="text" placeholder="(5)" class="d-input w-full px-3 py-1.5 border border-slate-300 rounded-lg focus:border-teal focus:outline-none font-semibold" />
+                  <div id="dfb-5" class="text-xs mt-1"></div>
+                </div>
+                <div class="p-3 rounded-xl bg-white border border-slate-200">
+                  <label class="text-navy font-bold text-xs block mb-1">6. Price per day:</label>
+                  <div class="flex items-center gap-2">
+                    <span class="italic text-slate-600">maximum</span>
+                    <input data-dq="6" type="text" placeholder="(6)" class="d-input w-28 px-3 py-1.5 border border-slate-300 rounded-lg focus:border-teal focus:outline-none font-semibold" />
+                    <span class="italic text-slate-600">euros</span>
+                  </div>
+                  <div id="dfb-6" class="text-xs mt-1"></div>
+                </div>
+              </div>
+
+              <div class="mt-4 p-4 rounded-xl bg-white border border-slate-200">
+                <p class="font-bold text-navy text-xs uppercase tracking-wider mb-3">Other requirements:</p>
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-sm">
+                  <div>
+                    <div class="flex items-center gap-2">
+                      <span>• fully equipped</span>
+                      <input data-dq="7" type="text" placeholder="(7)" class="d-input flex-1 px-2.5 py-1.5 border border-slate-300 rounded-lg focus:border-teal focus:outline-none font-semibold" />
+                    </div>
+                    <div id="dfb-7" class="text-xs mt-1"></div>
+                  </div>
+                  <div>
+                    <div class="flex items-center gap-2">
+                      <span>• view of</span>
+                      <input data-dq="8" type="text" placeholder="(8)" class="d-input flex-1 px-2.5 py-1.5 border border-slate-300 rounded-lg focus:border-teal focus:outline-none font-semibold" />
+                    </div>
+                    <div id="dfb-8" class="text-xs mt-1"></div>
+                  </div>
+                  <div>
+                    <div class="flex items-center gap-2">
+                      <span>• air conditioning must be</span>
+                      <input data-dq="9" type="text" placeholder="(9)" class="d-input flex-1 px-2.5 py-1.5 border border-slate-300 rounded-lg focus:border-teal focus:outline-none font-semibold" />
+                    </div>
+                    <div id="dfb-9" class="text-xs mt-1"></div>
+                  </div>
+                  <div>
+                    <div class="flex items-center gap-2">
+                      <span>•</span>
+                      <input data-dq="10" type="text" placeholder="(10)" class="d-input flex-1 px-2.5 py-1.5 border border-slate-300 rounded-lg focus:border-teal focus:outline-none font-semibold" />
+                      <span>for car</span>
+                    </div>
+                    <div id="dfb-10" class="text-xs mt-1"></div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="mt-4 flex flex-wrap gap-3">
+                <button onclick="checkDubaiAnswers()" class="px-5 py-2.5 rounded-xl bg-teal hover:bg-teal-dark text-white font-bold text-sm shadow-sm cursor-pointer transition">
+                  ✅ Kiểm tra đáp án (Track 03)
+                </button>
+                <button onclick="resetDubai()" class="px-4 py-2.5 rounded-xl bg-slate-200 hover:bg-slate-300 text-slate-700 font-bold text-sm cursor-pointer transition">
+                  🔄 Làm lại
+                </button>
+                <button onclick="toggleElement('dubaiKeyBox')" class="px-4 py-2.5 rounded-xl bg-navy hover:bg-navy-light text-white font-bold text-sm cursor-pointer transition">
+                  🔑 Xem / Ẩn Đáp án chuẩn
+                </button>
+              </div>
+
+              <div id="dubaiKeyBox" class="hidden mt-4 p-4 rounded-xl bg-white border border-slate-200 text-xs sm:text-sm text-slate-700 space-y-1">
+                <p class="font-extrabold text-navy uppercase text-xs tracking-wider mb-1">Đáp án chuẩn — Complete IELTS Bands 4–5 (Unit 1, p. 10, Track 03)</p>
+                <p><strong>1.</strong> Leo Blucher &nbsp;|&nbsp; <strong>2.</strong> Blumengasse &nbsp;|&nbsp; <strong>3.</strong> 4312 11057 &nbsp;|&nbsp; <strong>4.</strong> 1st / first &nbsp;|&nbsp; <strong>5.</strong> nine days / 9 days</p>
+                <p><strong>6.</strong> two hundred / 200 &nbsp;|&nbsp; <strong>7.</strong> kitchen &nbsp;|&nbsp; <strong>8.</strong> (the) sea &nbsp;|&nbsp; <strong>9.</strong> quiet &nbsp;|&nbsp; <strong>10.</strong> parking space</p>
+              </div>
+
+              <div class="teacher-only mt-4 p-4 rounded-xl bg-purple-50 border border-purple-200 border-l-4 border-l-purple-600 text-xs sm:text-sm text-purple-950 space-y-1">
+                <p class="font-extrabold uppercase tracking-wider text-purple-800">👩‍🏫 Ghi chú Giáo viên — Track 03 (Chỉ hiển thị ở Teacher Mode)</p>
+                <p>• <strong>Bẫy dễ sai:</strong> Câu 1–2 học sinh rất dễ sai chính tả tên riêng (<em>Blucher</em>, <em>Blumengasse</em>). Nên cho nghe Ex 1–2 (đánh vần) trước khi làm Ex 5.</p>
+                <p>• <strong>Chấm điểm linh hoạt:</strong> Câu 4 chấp nhận <code>1st</code>, <code>1</code>, <code>first</code>; Câu 5 chấp nhận <code>9 days</code> hoặc <code>nine days</code>; Câu 6 chấp nhận <code>200</code> hoặc <code>two hundred</code>.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- LISTENING 2: ANIMAL WORLD (TRACK 27) -->
+      <div id="listening-animal" class="hidden space-y-5">
+        <div class="bg-amber-light border border-amber-300 border-l-4 border-l-amber-500 rounded-2xl p-4">
+          <button onclick="toggleElement('listeningTipsBody')" class="w-full flex items-center justify-between text-left cursor-pointer">
+            <span class="font-display font-extrabold text-sm sm:text-base text-amber-900">💡 Tips làm dạng bài Table Completion (Listening — Tiếng Việt)</span>
+            <span class="text-xs font-bold text-amber-800 bg-amber-200/70 px-2.5 py-1 rounded-lg">Ẩn / Hiện</span>
+          </button>
+          <ul id="listeningTipsBody" class="mt-3 text-sm text-amber-950 list-disc pl-5 space-y-1.5 leading-relaxed">
+            <li><strong>Đọc kỹ tiêu đề các cột &amp; dòng:</strong> Xác định trước thông tin cần điền là địa điểm (<em>location</em>), loại sự kiện (<em>type of event</em>), tên riêng hay thời gian (<em>time</em>).</li>
+            <li><strong>Thứ tự thông tin:</strong> Đáp án luôn xuất hiện <strong>theo đúng thứ tự từ trên xuống dưới, từ trái sang phải</strong> trong bảng.</li>
+            <li><strong>Giới hạn từ:</strong> Đề yêu cầu <strong>NO MORE THAN TWO WORDS OR A NUMBER</strong>.</li>
+          </ul>
+        </div>
+
+        <div class="bg-white rounded-2xl shadow-sm border border-slate-200 overflow-hidden">
+          <!-- Detailed Hand-Crafted Wildlife Park / Zoo SVG Illustration -->
+          <div class="w-full border-b border-slate-200 overflow-hidden">
+            <svg viewBox="0 0 800 165" class="w-full h-auto max-h-44 block" xmlns="http://www.w3.org/2000/svg" aria-label="Animal World Wildlife Park">
+              <defs>
+                <linearGradient id="zooSky" x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0%" stop-color="#BAE6FD"/>
+                  <stop offset="100%" stop-color="#F0FDF4"/>
+                </linearGradient>
+                <linearGradient id="zooLawn" x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0%" stop-color="#86EFAC"/>
+                  <stop offset="100%" stop-color="#22C55E"/>
+                </linearGradient>
+              </defs>
+              <rect width="800" height="165" fill="url(#zooSky)"/>
+              <circle cx="712" cy="40" r="24" fill="#FDE047"/>
+              <path d="M0 104 Q190 74 390 100 T800 94 V165 H0 Z" fill="#BBF7D0"/>
+              <path d="M0 116 Q240 94 490 118 T800 108 V165 H0 Z" fill="url(#zooLawn)"/>
+              <!-- Winding Park Path -->
+              <path d="M250 165 Q310 130 380 132 T520 114 L560 114 Q450 136 390 142 T310 165 Z" fill="#FEF3C7"/>
+              <!-- Trees Left -->
+              <g transform="translate(80,122)">
+                <rect x="-6" y="-26" width="12" height="32" rx="3" fill="#78350F"/>
+                <circle cx="0" cy="-42" r="26" fill="#15803D"/>
+                <circle cx="-16" cy="-32" r="18" fill="#16A34A"/>
+                <circle cx="16" cy="-30" r="16" fill="#22C55E"/>
+              </g>
+              <!-- Trees Right -->
+              <g transform="translate(650,118)">
+                <rect x="-5" y="-24" width="10" height="30" rx="3" fill="#78350F"/>
+                <circle cx="0" cy="-38" r="22" fill="#15803D"/>
+                <circle cx="14" cy="-28" r="15" fill="#16A34A"/>
+              </g>
+              <!-- Exhibition Pavilion Tent -->
+              <g transform="translate(175,58)">
+                <polygon points="0,58 75,0 150,58" fill="#1B365D"/>
+                <polygon points="75,0 150,58 100,58" fill="#006D77"/>
+                <rect x="14" y="56" width="122" height="10" rx="2" fill="#E2E8F0"/>
+                <rect x="52" y="34" width="46" height="24" rx="2" fill="#FEF08A"/>
+                <line x1="75" y1="-12" x2="75" y2="0" stroke="#D97706" stroke-width="2.5"/>
+                <polygon points="75,-12 96,-6 75,0" fill="#EF4444"/>
+              </g>
+              <!-- Soaring Birds of Prey -->
+              <path d="M465 44 C484 22, 512 24, 526 40 C540 22, 568 22, 586 42 C562 34, 544 42, 526 54 C508 42, 488 34, 465 44 Z" fill="#78350F"/>
+              <path d="M395 32 C406 20, 420 22, 428 30 C436 20, 450 20, 458 32 C446 28, 436 32, 428 38 C420 32, 410 28, 395 32 Z" fill="#475569"/>
+              <rect x="360" y="76" width="160" height="32" rx="16" fill="#1B365D"/>
+              <text x="440" y="97" text-anchor="middle" fill="#FFFFFF" font-family="Plus Jakarta Sans,sans-serif" font-weight="800" font-size="12">ANIMAL WORLD</text>
+            </svg>
+          </div>
+          <div class="p-5">
+            <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-4 mb-4">
+              <div>
+                <h2 class="font-display font-extrabold text-xl text-navy">🦅 Animal World — Today's Events (Track 27)</h2>
+                <p class="text-sm text-slate-500 mt-0.5">Complete IELTS Bands 4–5 • Unit 5 (Animal world) • Table Completion</p>
+              </div>
+              <div class="flex flex-wrap gap-2">
+                <a href="https://soundcloud.com/linh-nguyen-247135209/complete-ielts-band-4-5-4" target="_blank" rel="noopener noreferrer"
+                  class="inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-orange-500 hover:bg-orange-600 text-white font-bold text-xs sm:text-sm shadow-sm transition">
+                  🎵 Mở Audio trên SoundCloud
+                </a>
+                <a href="https://www.liveworksheets.com/worksheet/en/esl-listening/1131957" target="_blank" rel="noopener noreferrer"
+                  class="inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-navy hover:bg-navy-light text-white font-bold text-xs sm:text-sm shadow-sm transition">
+                  📝 Mở Worksheet gốc (Liveworksheets)
+                </a>
+              </div>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-4 mb-5">
+              <div class="lg:col-span-7 bg-slate-50 rounded-xl p-3 border border-slate-200">
+                <p class="text-xs font-bold text-slate-500 mb-2 uppercase tracking-wider">Trình phát SoundCloud trực tuyến</p>
+                <iframe width="100%" height="120" scrolling="no" frameborder="no" allow="autoplay"
+                  src="https://w.soundcloud.com/player/?url=https%3A//soundcloud.com/linh-nguyen-247135209/complete-ielts-band-4-5-4&color=%23006d77&auto_play=false&hide_related=true&show_comments=false&show_user=true&show_reposts=false&show_teaser=false">
+                </iframe>
+              </div>
+              <div class="lg:col-span-5 bg-teal-light/60 rounded-xl p-4 border border-teal/20 flex flex-col justify-between">
+                <div>
+                  <p class="text-xs font-extrabold text-teal uppercase tracking-wider mb-1">🎙️ Dành cho Giáo viên (Chèn file MP3)</p>
+                  <p class="text-xs text-slate-600 mb-3">Tải file audio MP3 Track 27 từ máy tính để phát trực tiếp:</p>
+                  <input type="file" accept="audio/*" onchange="loadAudioFile(event, 'teacherAudioPlayer')"
+                    class="block w-full text-xs text-slate-600 file:mr-3 file:py-2 file:px-3 file:rounded-lg file:border-0 file:text-xs file:font-bold file:bg-teal file:text-white hover:file:bg-teal-dark cursor-pointer" />
+                </div>
+                <audio id="teacherAudioPlayer" controls class="w-full mt-3 hidden rounded-lg"></audio>
+              </div>
+            </div>
+
+            <h3 class="font-display font-bold text-base text-navy mb-3">🔤 Từ vựng mới cần biết trước khi nghe (Animal World)</h3>
+            <div id="listeningVocabGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 mb-5"></div>
+
+            <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2 mb-3">
+              <div>
+                <h3 class="font-display font-extrabold text-lg text-navy">Exercise 3 (Track 27): Complete the table below</h3>
+                <p class="text-sm text-slate-600">Write <strong>NO MORE THAN TWO WORDS OR A NUMBER</strong> for each answer.</p>
+              </div>
+              <span id="listeningScoreBadge" class="hidden px-3 py-1.5 rounded-xl font-bold text-sm"></span>
+            </div>
+
+            <div class="overflow-x-auto">
+              <table class="w-full border-collapse text-sm">
+                <thead>
+                  <tr class="bg-navy text-white text-left">
+                    <th class="p-3 border border-navy rounded-tl-lg">name of event</th>
+                    <th class="p-3 border border-navy">location</th>
+                    <th class="p-3 border border-navy">type of event</th>
+                    <th class="p-3 border border-navy rounded-tr-lg">time</th>
+                  </tr>
+                </thead>
+                <tbody class="divide-y divide-slate-200">
+                  <tr class="bg-white">
+                    <td class="p-3 border border-slate-200 italic font-medium">The World of Ants</td>
+                    <td class="p-3 border border-slate-200">the <input data-lq="1" type="text" placeholder="(1)" class="l-input w-36 px-2.5 py-1.5 border border-slate-300 rounded-lg focus:border-teal focus:outline-none text-sm font-semibold" /><div id="lfb-1" class="text-xs mt-1"></div></td>
+                    <td class="p-3 border border-slate-200"><input data-lq="2" type="text" placeholder="(2)" class="l-input w-36 px-2.5 py-1.5 border border-slate-300 rounded-lg focus:border-teal focus:outline-none text-sm font-semibold" /><div id="lfb-2" class="text-xs mt-1"></div></td>
+                    <td class="p-3 border border-slate-200 font-medium">11 a.m.</td>
+                  </tr>
+                  <tr class="bg-slate-50">
+                    <td class="p-3 border border-slate-200 italic font-medium">The <input data-lq="3" type="text" placeholder="(3)" class="l-input w-36 px-2.5 py-1.5 border border-slate-300 rounded-lg focus:border-teal focus:outline-none text-sm font-semibold not-italic" /><div id="lfb-3" class="text-xs mt-1 not-italic"></div></td>
+                    <td class="p-3 border border-slate-200"><input data-lq="4" type="text" placeholder="(4)" class="l-input w-36 px-2.5 py-1.5 border border-slate-300 rounded-lg focus:border-teal focus:outline-none text-sm font-semibold" /><div id="lfb-4" class="text-xs mt-1"></div></td>
+                    <td class="p-3 border border-slate-200 font-medium">film</td>
+                    <td class="p-3 border border-slate-200 font-medium">12 noon</td>
+                  </tr>
+                  <tr class="bg-white">
+                    <td class="p-3 border border-slate-200 italic font-medium">Encouraging <input data-lq="5" type="text" placeholder="(5)" class="l-input w-36 px-2.5 py-1.5 border border-slate-300 rounded-lg focus:border-teal focus:outline-none text-sm font-semibold not-italic" /><div id="lfb-5" class="text-xs mt-1 not-italic"></div></td>
+                    <td class="p-3 border border-slate-200 font-medium">Exhibition Room</td>
+                    <td class="p-3 border border-slate-200 font-medium">demonstration</td>
+                    <td class="p-3 border border-slate-200 font-medium">2.30 p.m.</td>
+                  </tr>
+                  <tr class="bg-slate-50">
+                    <td class="p-3 border border-slate-200 italic font-medium">Birds of Prey</td>
+                    <td class="p-3 border border-slate-200 font-medium">the lawn</td>
+                    <td class="p-3 border border-slate-200"><input data-lq="6" type="text" placeholder="(6)" class="l-input w-36 px-2.5 py-1.5 border border-slate-300 rounded-lg focus:border-teal focus:outline-none text-sm font-semibold" /><div id="lfb-6" class="text-xs mt-1"></div></td>
+                    <td class="p-3 border border-slate-200"><input data-lq="7" type="text" placeholder="(7)" class="l-input w-24 px-2.5 py-1.5 border border-slate-300 rounded-lg focus:border-teal focus:outline-none text-sm font-semibold" /> p.m.<div id="lfb-7" class="text-xs mt-1"></div></td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+
+            <div class="mt-4 flex flex-wrap gap-3">
+              <button onclick="checkListeningAnswers()" class="px-5 py-2.5 rounded-xl bg-teal hover:bg-teal-dark text-white font-bold text-sm shadow-sm cursor-pointer transition">✅ Kiểm tra đáp án</button>
+              <button onclick="resetListening()" class="px-4 py-2.5 rounded-xl bg-slate-200 hover:bg-slate-300 text-slate-700 font-bold text-sm cursor-pointer transition">🔄 Làm lại</button>
+              <button onclick="toggleElement('audioScriptBox')" class="px-4 py-2.5 rounded-xl bg-navy hover:bg-navy-light text-white font-bold text-sm cursor-pointer transition">📜 Xem / Ẩn Audio Script</button>
+            </div>
+
+            <div id="audioScriptBox" class="hidden mt-4 p-4 rounded-xl bg-slate-50 border border-slate-200 text-sm text-slate-700 leading-relaxed space-y-2">
+              <p class="font-bold text-navy uppercase text-xs tracking-wider mb-1">Audio Script Reference — Animal World (Track 27)</p>
+              <p><strong>Information Officer:</strong> Welcome to Animal World! At 11 o'clock, there's a <mark class="bg-amber-200 px-1 rounded">lecture</mark> called <em>The World of Ants</em>, in the <mark class="bg-amber-200 px-1 rounded">insect house</mark>.</p>
+              <p>At 12 noon, we're showing a film called <em>The <mark class="bg-amber-200 px-1 rounded">Great Migration</mark></em>, in the <mark class="bg-amber-200 px-1 rounded">cinema</mark>.</p>
+              <p>At 2.30 p.m., there is a demonstration in the Exhibition Room on <em>Encouraging <mark class="bg-amber-200 px-1 rounded">wildlife</mark></em>.</p>
+              <p>Finally, <em>Birds of Prey</em> is a <mark class="bg-amber-200 px-1 rounded">flying display</mark> on the lawn at <mark class="bg-amber-200 px-1 rounded">3.45</mark> p.m.</p>
+            </div>
+
+            <div class="teacher-only mt-4 p-4 rounded-xl bg-purple-50 border border-purple-200 border-l-4 border-l-purple-600 text-xs sm:text-sm text-purple-950 space-y-1">
+              <p class="font-extrabold uppercase tracking-wider text-purple-800">👩‍🏫 Ghi chú Giáo viên — Track 27 (Chỉ hiển thị ở Teacher Mode)</p>
+              <p>• <strong>Bẫy dễ sai:</strong> Câu 1 học sinh dễ viết thừa <em>the</em> (<em>the insect house</em> thay vì <em>insect house</em>); Câu 7 chấp nhận <code>3.45</code> hoặc <code>3:45</code>.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         TAB 4: WRITING (VIẾT LUẬN) — DOUBLE QUESTION ESSAY
+         ========================================================= -->
+    <section id="tab-writing" class="tab-panel hidden space-y-5">
+      <div class="bg-amber-light border border-amber-300 border-l-4 border-l-amber-500 rounded-2xl p-4">
+        <h2 class="font-display font-extrabold text-base text-amber-900 mb-2">💡 Hướng dẫn viết Double Question Essay (pp. 61–62 — Tiếng Việt)</h2>
+        <ol class="text-sm text-amber-950 list-decimal pl-5 space-y-1 leading-relaxed">
+          <li><strong>Đọc &amp; gạch chân từ khóa:</strong> Xác định cả <strong>2 câu hỏi</strong> trong đề bài (đặc biệt lưu ý câu hỏi xin quan điểm: <em>positive or negative development?</em>).</li>
+          <li><strong>Mở bài (Introduction — 2–3 câu):</strong> Paraphrase đề bài + trả lời ngắn gọn Q1 &amp; nêu rõ quan điểm Q2.</li>
+          <li><strong>Kết bài (Conclusion — 2 câu):</strong> Bắt đầu bằng <em>In conclusion,</em> → tóm tắt lại ý chính của cả 2 câu hỏi &amp; khẳng định lại quan điểm rõ ràng.</li>
+        </ol>
+      </div>
+
+      <!-- Collocation Sorter -->
+      <div class="bg-white rounded-2xl shadow-sm border border-slate-200 p-5">
+        <h3 class="font-display font-extrabold text-lg text-navy mb-1">Language Focus 1: Collocations với ‘environment’</h3>
+        <p class="text-sm text-slate-500 mb-4">Chọn <strong>P</strong> (Positive — tích cực) hoặc <strong>N</strong> (Negative — tiêu cực) cho từng động từ:</p>
+        <div id="collocationGrid" class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-6 gap-3"></div>
+        <div class="mt-4 flex flex-wrap items-center gap-3">
+          <button onclick="checkCollocations()" class="px-5 py-2 rounded-xl bg-teal hover:bg-teal-dark text-white font-bold text-sm cursor-pointer transition">✅ Kiểm tra Collocations</button>
+          <span id="collocationResult" class="text-sm font-bold"></span>
+        </div>
+      </div>
+
+      <!-- Sample A vs B -->
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-5">
+        <div class="bg-white rounded-2xl shadow-sm border border-slate-200 p-5">
+          <h3 class="font-display font-bold text-base text-navy mb-2">Exercise 5: Chọn Mở bài (Introduction) tốt hơn</h3>
+          <div class="space-y-3 text-sm">
+            <div class="p-3 rounded-xl bg-slate-50 border border-slate-200"><strong>A.</strong> Many countries use both fossil fuels and alternative sources of energy. Coal, oil and gas are the most common. Alternative sources do exist and the move from fossil fuels to alternative sources of energy is a development.</div>
+            <div class="p-3 rounded-xl bg-slate-50 border border-slate-200"><strong>B.</strong> Many countries depend on energy sources that use fossil fuels. Nowadays, however, there are several alternative energy sources available, such as wind or solar energy. The transition from fossil fuels to renewable energy can only be a good thing with positive consequences for the environment.</div>
+          </div>
+          <div class="flex gap-2 mt-3">
+            <button onclick="answerSample('intro', 'A')" class="px-4 py-1.5 rounded-lg bg-slate-200 hover:bg-slate-300 font-bold text-xs cursor-pointer">Chọn Sample A</button>
+            <button onclick="answerSample('intro', 'B')" class="px-4 py-1.5 rounded-lg bg-navy hover:bg-navy-light text-white font-bold text-xs cursor-pointer">Chọn Sample B</button>
+          </div>
+          <div id="sampleIntroFeedback" class="hidden"></div>
+        </div>
+
+        <div class="bg-white rounded-2xl shadow-sm border border-slate-200 p-5">
+          <h3 class="font-display font-bold text-base text-navy mb-2">Exercise 6: Chọn Kết bài (Conclusion) tốt hơn</h3>
+          <div class="space-y-3 text-sm">
+            <div class="p-3 rounded-xl bg-slate-50 border border-slate-200"><strong>A.</strong> In conclusion, although some countries still use fossil fuels, alternative energy sources could be an alternative. The development from fossil fuels might be positive but could also be negative, depending on the environmental circumstances which people often talk about.</div>
+            <div class="p-3 rounded-xl bg-slate-50 border border-slate-200"><strong>B.</strong> In conclusion, although a majority of countries still need to use fossil fuels for energy production, there are a range of alternative energy sources which could replace fossil fuels which damage the environment. Any move towards cleaner alternative sources is a clear improvement for everyone.</div>
+          </div>
+          <div class="flex gap-2 mt-3">
+            <button onclick="answerSample('concl', 'A')" class="px-4 py-1.5 rounded-lg bg-slate-200 hover:bg-slate-300 font-bold text-xs cursor-pointer">Chọn Sample A</button>
+            <button onclick="answerSample('concl', 'B')" class="px-4 py-1.5 rounded-lg bg-navy hover:bg-navy-light text-white font-bold text-xs cursor-pointer">Chọn Sample B</button>
+          </div>
+          <div id="sampleConclFeedback" class="hidden"></div>
+        </div>
+      </div>
+
+      <!-- Practice Task: Robots -->
+      <div class="bg-white rounded-2xl shadow-sm border border-slate-200 p-5">
+        <h3 class="font-display font-extrabold text-lg text-navy mb-2">Exercise 7–9 (p. 62): Practice Task — Robots in the future</h3>
+        <div class="p-4 rounded-xl bg-navy/5 border-l-4 border-navy text-navy font-semibold italic text-sm mb-4">
+          Experts predict that robots are going to become more and more important in our lives. What could robots do in the future? Will this be a positive or a negative development?
+        </div>
+
+        <div class="space-y-4">
+          <div>
+            <div class="flex justify-between items-center mb-1">
+              <label class="font-bold text-sm text-navy">Introduction (Mở bài):</label>
+              <span id="introWordCount" class="text-xs font-bold text-teal">0 words</span>
+            </div>
+            <textarea id="writingIntroInput" oninput="updateWordCounts()" rows="3" placeholder="It is predicted that automated machines will play a vital role in our daily lives..."
+              class="w-full p-3 rounded-xl border border-slate-300 focus:border-teal focus:outline-none text-sm"></textarea>
+          </div>
+          <div>
+            <div class="flex justify-between items-center mb-1">
+              <label class="font-bold text-sm text-navy">Conclusion (Kết bài):</label>
+              <span id="conclWordCount" class="text-xs font-bold text-teal">0 words</span>
+            </div>
+            <textarea id="writingConclInput" oninput="updateWordCounts()" rows="3" placeholder="In conclusion, although intelligent machines can take over tasks such as..."
+              class="w-full p-3 rounded-xl border border-slate-300 focus:border-teal focus:outline-none text-sm"></textarea>
+          </div>
+        </div>
+
+        <div class="mt-4 flex flex-wrap items-center gap-3">
+          <button onclick="saveWritingPractice()" class="px-5 py-2.5 rounded-xl bg-teal hover:bg-teal-dark text-white font-bold text-sm shadow-sm cursor-pointer transition">💾 Lưu bài viết &amp; Đếm từ</button>
+          <button onclick="toggleElement('writingSampleBox')" class="px-4 py-2.5 rounded-xl bg-navy hover:bg-navy-light text-white font-bold text-sm shadow-sm cursor-pointer transition">📄 Xem / Ẩn Bài mẫu (Band 5.0)</button>
+          <span id="writingSaveStatus" class="text-sm font-semibold text-emerald-700"></span>
+        </div>
+
+        <div id="writingSampleBox" class="hidden mt-4 p-4 rounded-xl bg-slate-50 border border-slate-200 text-sm text-slate-700 space-y-2 leading-relaxed">
+          <p class="font-extrabold text-navy uppercase text-xs tracking-wider">📄 Bài mẫu tham khảo — Band 5.0 (Dành cho Học sinh)</p>
+          <p><strong>Introduction:</strong> It is predicted that automated machines will play a vital role in our daily lives in the future. While robots will be able to help families with housework and assist factory workers with dangerous jobs, I believe this trend is a very positive development for society.</p>
+          <p><strong>Conclusion:</strong> In conclusion, although intelligent machines can take over tasks such as cleaning homes and assembling heavy products, their growing presence brings clear benefits in saving time and improving safety if governments provide proper job training.</p>
+        </div>
+
+        <div class="teacher-only mt-4 p-4 rounded-xl bg-purple-50 border border-purple-200 border-l-4 border-l-purple-600 text-xs sm:text-sm text-purple-950 space-y-1">
+          <p class="font-extrabold uppercase tracking-wider text-purple-800">👩‍🏫 Ghi chú Chấm bài Giáo viên (Chỉ hiển thị ở Teacher Mode)</p>
+          <p>• <strong>Task Response (TR):</strong> Kiểm tra học sinh đã trả lời đủ CẢ 2 câu hỏi chưa (Q1: robot làm gì; Q2: tích cực hay tiêu cực).</p>
+          <p>• <strong>Lexical Resource (LR):</strong> Khuyến khích paraphrase <em>robots → automated / intelligent machines</em>, tránh lặp nguyên văn đề bài.</p>
+          <p>• <strong>Lỗi thường gặp:</strong> Nhắc học sinh chọn dứt khoát 1 hướng, không viết nước đôi.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         TAB 5: BẢNG ĐIỂM & LỊCH SỬ (TRACKER)
+         ========================================================= -->
+    <section id="tab-tracker" class="tab-panel hidden space-y-5">
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+        <div class="bg-white rounded-2xl shadow-sm border border-slate-200 p-5">
+          <p class="text-xs font-bold text-slate-500 uppercase tracking-wider">Học sinh</p>
+          <p id="statName" class="font-display font-extrabold text-xl text-navy mt-1 truncate">—</p>
+        </div>
+        <div class="bg-white rounded-2xl shadow-sm border border-slate-200 p-5">
+          <p class="text-xs font-bold text-slate-500 uppercase tracking-wider">Tổng số lần làm bài</p>
+          <p id="statAttempts" class="font-display font-extrabold text-3xl text-teal mt-1">0</p>
+        </div>
+        <div class="bg-white rounded-2xl shadow-sm border border-slate-200 p-5">
+          <p class="text-xs font-bold text-slate-500 uppercase tracking-wider">Điểm cao nhất</p>
+          <p id="statBest" class="font-display font-extrabold text-3xl text-emerald mt-1">0%</p>
+        </div>
+        <div class="bg-white rounded-2xl shadow-sm border border-slate-200 p-5">
+          <p class="text-xs font-bold text-slate-500 uppercase tracking-wider">Hoạt động gần nhất</p>
+          <p id="statLatest" class="font-display font-bold text-sm text-slate-700 mt-2">Chưa có dữ liệu</p>
+        </div>
+      </div>
+
+      <div class="bg-white rounded-2xl shadow-sm border border-slate-200 p-5">
+        <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3 mb-4">
+          <h2 class="font-display font-extrabold text-lg text-navy">📊 Lịch sử làm bài chi tiết</h2>
+          <div class="flex flex-wrap gap-2">
+            <button onclick="copyProgressReport()" class="px-4 py-2 rounded-xl bg-teal hover:bg-teal-dark text-white font-bold text-xs sm:text-sm cursor-pointer transition">📋 Copy báo cáo gửi Thầy Long</button>
+            <button onclick="clearHistory()" class="px-4 py-2 rounded-xl bg-crimson-light hover:bg-red-100 text-crimson font-bold text-xs sm:text-sm cursor-pointer transition">🗑️ Xóa lịch sử</button>
+          </div>
+        </div>
+        <div class="overflow-x-auto">
+          <table class="w-full text-sm border-collapse">
+            <thead>
+              <tr class="bg-navy text-white text-left">
+                <th class="p-3 rounded-tl-lg">Thời gian</th>
+                <th class="p-3">Phần thi / Bài tập</th>
+                <th class="p-3 text-center">Lần</th>
+                <th class="p-3 text-center">Điểm</th>
+                <th class="p-3 text-center rounded-tr-lg">Tỷ lệ</th>
+              </tr>
+            </thead>
+            <tbody id="historyTableBody" class="divide-y divide-slate-200"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="bg-navy text-blue-200 text-xs py-4 text-center mt-8">
+    <p>© 2026 <strong class="text-white">NGOẠI NGỮ QUỐC TẾ MỸ 6 • AIES</strong> — IELTS 4.0–5.0 Practice Portal • Instructor: <strong class="text-amber-300">Mr. Thành Long</strong></p>
+  </footer>
+
+  <script>
+    const VOCAB_DATA = [
+      { word: "fluctuation", pos: "noun", topic: "Air Conditioning", vi: "sự dao động, thay đổi liên tục", uk: "/ˌflʌk.tʃuˈeɪ.ʃən/", us: "/ˌflʌk.tʃuˈeɪ.ʃən/", example: "At a Brooklyn printing plant, <b>fluctuations</b> in heat and moisture were causing the size of the printing paper to keep changing slightly." },
+      { word: "align", pos: "verb", topic: "Air Conditioning", vi: "căn chỉnh thẳng hàng", uk: "/əˈlaɪn/", us: "/əˈlaɪn/", example: "Carrier’s invention made it possible to control temperature and humidity levels and so <b>align</b> the colours." },
+      { word: "humidity", pos: "noun", topic: "Air Conditioning", vi: "độ ẩm trong không khí", uk: "/hjuːˈmɪd.ə.ti/", us: "/hjuːˈmɪd.ə.t̬i/", example: "Carrier’s invention made it possible to control temperature and <b>humidity</b> levels." },
+      { word: "widespread", pos: "adjective", topic: "Air Conditioning", vi: "lan rộng, phổ biến", uk: "/ˌwaɪdˈspred/", us: "/ˈwaɪd.spred/", example: "Its size meant it took up too much space to come into <b>widespread</b> use." },
+      { word: "luxury", pos: "noun", topic: "Air Conditioning", vi: "thứ xa xỉ", uk: "/ˈlʌk.ʃər.i/", us: "/ˈlʌk.ʃɚ.i/", example: "Money-conscious employers regarded air conditioning as a <b>luxury</b>." },
+      { word: "productivity", pos: "noun", topic: "Air Conditioning", vi: "năng suất làm việc", uk: "/ˌprɒd.ʌkˈtɪv.ə.ti/", us: "/ˌprɑː.dʌkˈtɪv.ə.t̬i/", example: "Installing air conditioning increased <b>productivity</b> amongst employees." },
+      { word: "efficiency", pos: "noun", topic: "Air Conditioning", vi: "hiệu quả công việc", uk: "/ɪˈfɪʃ.ən.si/", us: "/ɪˈfɪʃ.ən.si/", example: "The majority of companies cited air conditioning as the single most important contributor to <b>efficiency</b> in offices." },
+      { word: "critic", pos: "noun", topic: "Air Conditioning", vi: "người chỉ trích, phê bình", uk: "/ˈkrɪt.ɪk/", us: "/ˈkrɪt̬.ɪk/", example: "However, air conditioning has its <b>critics</b>." },
+
+      { word: "preliminary", pos: "adjective", topic: "Rubik's Cube", vi: "mở đầu, sơ bộ", uk: "/prɪˈlɪm.ɪ.nər.i/", us: "/prɪˈlɪm.ə.ner.i/", example: "He began the <b>preliminary</b> work on an invention that he called the ‘Magic Cube’." },
+      { word: "fall apart", pos: "phrasal verb", topic: "Rubik's Cube", vi: "vỡ vụn, tách rời", uk: "/fɔːl əˈpɑːt/", us: "/fɑːl əˈpɑːrt/", example: "Without <b>falling apart</b>, Rubik first attempted to join them using elastic bands." },
+      { word: "attempt", pos: "verb", topic: "Rubik's Cube", vi: "cố gắng, nỗ lực", uk: "/əˈtempt/", us: "/əˈtempt/", example: "Rubik first <b>attempted</b> to join them together using elastic bands." },
+      { word: "assemble", pos: "verb", topic: "Rubik's Cube", vi: "lắp ráp", uk: "/əˈsem.bəl/", us: "/əˈsem.bəl/", example: "Rubik then solved the problem by <b>assembling</b> them using a rounded interior." },
+      { word: "experiment", pos: "verb", topic: "Rubik's Cube", vi: "thử nghiệm", uk: "/ɪkˈsper.ɪ.mənt/", us: "/ɪkˈsper.ə.mənt/", example: "He <b>experimented</b> with different ways of marking the smaller cubes." },
+      { word: "object", pos: "noun", topic: "Rubik's Cube", vi: "mục đích, mục tiêu", uk: "/ˈɒb.dʒɪkt/", us: "/ˈɑːb.dʒekt/", example: "The <b>object</b> was to twist the layers of small cubes so that each side was an identical colour." },
+      { word: "diagonally", pos: "adverb", topic: "Rubik's Cube", vi: "theo đường chéo", uk: "/daɪˈæɡ.ən.əl.i/", us: "/daɪˈæɡ.ən.əl.i/", example: "Each smaller cube could be turned in any direction except <b>diagonally</b>." },
+      { word: "identical", pos: "adjective", topic: "Rubik's Cube", vi: "giống hệt nhau", uk: "/aɪˈden.tɪ.kəl/", us: "/aɪˈden.t̬ɪ.kəl/", example: "Each side of the large cube was an <b>identical</b> colour." },
+
+      { word: "prey", pos: "noun", topic: "Bee-eater", vi: "con mồi", uk: "/preɪ/", us: "/preɪ/", example: "The rubbing makes its <b>prey</b> harmless." },
+      { word: "breed", pos: "verb", topic: "Bee-eater", vi: "sinh sản", uk: "/briːd/", us: "/briːd/", example: "European bee-eaters form families that <b>breed</b> in the spring and summer." },
+      { word: "migration", pos: "noun", topic: "Bee-eater", vi: "sự di cư", uk: "/maɪˈɡreɪ.ʃən/", us: "/maɪˈɡreɪ.ʃən/", example: "It’s an extremely risky stratagem, this <b>migration</b>." },
+      { word: "predator", pos: "noun", topic: "Bee-eater", vi: "động vật săn mồi", uk: "/ˈpred.ə.tər/", us: "/ˈpred.ə.t̬ɚ/", example: "At least 30 percent of the birds will be killed by <b>predators</b>." },
+      { word: "riverbank", pos: "noun", topic: "Bee-eater", vi: "bờ sông", uk: "/ˈrɪv.ə.bæŋk/", us: "/ˈrɪv.ɚ.bæŋk/", example: "Birds build nests by digging tunnels in <b>riverbanks</b>." },
+      { word: "pesticide", pos: "noun", topic: "Bee-eater", vi: "thuốc trừ sâu", uk: "/ˈpes.tɪ.saɪd/", us: "/ˈpes.tə.saɪd/", example: "There are fewer insects around as a result of <b>pesticides</b>." },
+      { word: "harmless", pos: "adjective", topic: "Bee-eater", vi: "vô hại", uk: "/ˈhɑːm.ləs/", us: "/ˈhɑːrm.ləs/", example: "The rubbing makes its prey <b>harmless</b>." },
+
+      { word: "population", pos: "noun", topic: "Friendliest City", vi: "dân số, dân cư", uk: "/ˌpɒp.jʊˈleɪ.ʃən/", us: "/ˌpɑː.pjəˈleɪ.ʃən/", example: "Cities where people have less money generally have friendlier <b>populations</b>." },
+      { word: "inhabitant", pos: "noun", topic: "Friendliest City", vi: "cư dân", uk: "/ɪnˈhæb.ɪ.tənt/", us: "/ɪnˈhæb.ɪ.tənt/", example: "<b>Inhabitants</b> of Amsterdam helped the researchers in 53 percent of cases." },
+      { word: "lifestyle", pos: "noun", topic: "Friendliest City", vi: "lối sống", uk: "/ˈlaɪf.staɪl/", us: "/ˈlaɪf.staɪl/", example: "Cities with a more relaxed way of life (<b>lifestyle</b>)." },
+      { word: "relaxed", pos: "adjective", topic: "Friendliest City", vi: "thoải mái, thư thái", uk: "/rɪˈlækst/", us: "/rɪˈlækst/", example: "People are more helpful in cities with a more <b>relaxed</b> way of life." },
+      { word: "ignore", pos: "verb", topic: "Friendliest City", vi: "phớt lờ, không chú ý", uk: "/ɪɡˈnɔːr/", us: "/ɪɡˈnɔːr/", example: "They hurry and often <b>ignore</b> strangers." },
+      { word: "stranger", pos: "noun", topic: "Friendliest City", vi: "người lạ", uk: "/ˈstreɪn.dʒər/", us: "/ˈstreɪn.dʒɚ/", example: "They carried out a study into the way locals treated <b>strangers</b> in 23 cities." },
+
+      { word: "enquiry", pos: "noun", topic: "Dubai Palm Apartments", vi: "yêu cầu hỏi thông tin, đặt phòng", uk: "/ɪnˈkwaɪə.ri/", us: "/ɪnˈkwaɪr.i/", example: "<b>Enquiry</b> taken by Amanda for Dubai Palm Apartments." },
+      { word: "fully equipped", pos: "adjective phrase", topic: "Dubai Palm Apartments", vi: "được trang bị đầy đủ tiện nghi", uk: "/ˈfʊl.i ɪˈkwɪpt/", us: "/ˈfʊl.i ɪˈkwɪpt/", example: "He would like a <b>fully equipped</b> kitchen." },
+      { word: "parking space", pos: "noun phrase", topic: "Dubai Palm Apartments", vi: "chỗ đậu xe", uk: "/ˈpɑː.kɪŋ speɪs/", us: "/ˈpɑːr.kɪŋ speɪs/", example: "He needs a <b>parking space</b> for his car." },
+
+      { word: "exhibition", pos: "noun", topic: "Animal World", vi: "cuộc triển lãm", uk: "/ˌek.sɪˈbɪʃ.ən/", us: "/ˌek.səˈbɪʃ.ən/", example: "Encouraging wildlife takes place in the <b>Exhibition</b> Room." },
+      { word: "demonstration", pos: "noun", topic: "Animal World", vi: "buổi minh họa thực tế", uk: "/ˌdem.ənˈstreɪ.ʃən/", us: "/ˌdem.ənˈstreɪ.ʃən/", example: "There is a practical <b>demonstration</b> at 2.30 p.m." },
+      { word: "lawn", pos: "noun", topic: "Animal World", vi: "bãi cỏ", uk: "/lɔːn/", us: "/lɑːn/", example: "Birds of Prey will take place on the <b>lawn</b>." },
+      { word: "wildlife", pos: "noun", topic: "Animal World", vi: "động vật hoang dã", uk: "/ˈwaɪld.laɪf/", us: "/ˈwaɪld.laɪf/", example: "Encouraging <b>wildlife</b> in your own garden." },
+      { word: "conservation", pos: "noun", topic: "Animal World", vi: "sự bảo tồn", uk: "/ˌkɒn.səˈveɪ.ʃən/", us: "/ˌkɑːn.sɚˈveɪ.ʃən/", example: "Zoos play an important role in wildlife <b>conservation</b>." }
+    ];
+
+    const READINGS = {
+      ac: {
+        id: "ac",
+        tabLabel: "Reading 1: Air Conditioning (pp. 38–39)",
+        title: "Air Conditioning",
+        subtitle: "The history of an invention that makes life more pleasant",
+        ref: "Unit 4 • pp. 38–39",
+        instruction: "Multiple Choice (Q1–5): Choose the correct letter, A, B, C or D.",
+        tipsTitle: "💡 Tips làm dạng bài Multiple Choice (Tiếng Việt)",
+        teacherNote: "• <strong>Phân bổ:</strong> 15–18 phút.<br>• <strong>Bẫy dễ sai:</strong> Câu 1 nhiều học sinh chọn nhầm B, nhắc đọc kỹ mục đích gốc ở nhà máy in Brooklyn là xử lý nhiệt/độ ẩm (D). Câu 5 cần đọc hết cả 2 vế của Jed Brown.",
+        illustration: `<svg viewBox="0 0 640 135" class="w-full h-auto max-h-36 block" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="acLeft" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#FDE68A"/><stop offset="100%" stop-color="#F59E0B" stop-opacity="0.35"/></linearGradient><linearGradient id="acRight" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#E0F2FE"/><stop offset="100%" stop-color="#BAE6FD"/></linearGradient></defs><rect width="320" height="135" fill="url(#acLeft)"/><rect x="320" width="320" height="135" fill="url(#acRight)"/><line x1="320" y1="0" x2="320" y2="135" stroke="#FFFFFF" stroke-width="5"/><g transform="translate(26,38)"><rect x="0" y="28" width="124" height="54" rx="4" fill="#78350F"/><rect x="10" y="16" width="104" height="16" rx="2" fill="#92400E"/><circle cx="32" cy="54" r="14" fill="#D97706" stroke="#451A03" stroke-width="2"/><circle cx="32" cy="54" r="5" fill="#FEF3C7"/><circle cx="90" cy="54" r="14" fill="#D97706" stroke="#451A03" stroke-width="2"/><circle cx="90" cy="54" r="5" fill="#FEF3C7"/><path d="M134 52 H178 V18 H260" stroke="#64748B" stroke-width="10" fill="none" stroke-linejoin="round"/><rect x="172" y="42" width="100" height="40" rx="3" fill="#FFFFFF" stroke="#94A3B8"/><line x1="184" y1="54" x2="260" y2="54" stroke="#CBD5E1" stroke-width="3"/><line x1="184" y1="66" x2="245" y2="66" stroke="#CBD5E1" stroke-width="3"/></g><text x="160" y="22" text-anchor="middle" font-family="Plus Jakarta Sans,sans-serif" font-weight="800" font-size="11.5" fill="#78350F">1902 BROOKLYN PRINTING PLANT</text><g transform="translate(362,18)"><rect x="35" y="10" width="160" height="26" rx="6" fill="#FFFFFF" stroke="#0284C7" stroke-width="2"/><line x1="48" y1="28" x2="182" y2="28" stroke="#94A3B8" stroke-width="2"/><path d="M70 42 Q62 56 70 70 M115 42 Q107 56 115 70 M160 42 Q152 56 160 70" stroke="#0EA5E9" stroke-width="2.5" fill="none" stroke-linecap="round"/><rect x="10" y="84" width="210" height="10" rx="2" fill="#1B365D"/><rect x="28" y="94" width="10" height="20" fill="#334155"/><rect x="192" y="94" width="10" height="20" fill="#334155"/><rect x="75" y="60" width="60" height="24" rx="2" fill="#334155"/><rect x="79" y="64" width="52" height="16" fill="#BAE6FD"/><ellipse cx="228" cy="78" rx="14" ry="18" fill="#16A34A"/><rect x="218" y="92" width="20" height="16" rx="2" fill="#D97706"/></g><text x="480" y="22" text-anchor="middle" font-family="Plus Jakarta Sans,sans-serif" font-weight="800" font-size="11.5" fill="#0369A1">MODERN COOLED OFFICE</text></svg>`,
+        tips: [
+          "Đọc câu hỏi và gạch chân <strong>từ khóa</strong> TRƯỚC khi đọc các lựa chọn A, B, C, D.",
+          "Dùng kỹ thuật <em>scan</em> để định vị đúng đoạn văn chứa thông tin.",
+          "Dùng <strong>phương pháp loại trừ</strong> và <strong>khớp nghĩa (paraphrase)</strong>."
+        ],
+        paragraphs: [
+          `Willis Carrier designed the first air-conditioning unit in 1902, just a year after graduating from Cornell University with a Master’s in Engineering.`,
+          `<span class="ev-span" data-ev="ac-1">At a Brooklyn printing plant, fluctuations in heat and moisture were causing the size of the printing paper to keep changing slightly, making it hard to align different colours. Carrier’s invention made it possible to control temperature and humidity levels and so align the colours.</span> The invention also allowed industries such as film, processed food, textiles and pharmaceuticals to improve the quality of their products.`,
+          `<span class="ev-span" data-ev="ac-2">In 1914, the first air-conditioning device was installed in a private house. However, its size, similar to that of an early computer, meant it took up too much space to come into widespread use, and later models, such as the Weathermaker, which Carrier brought out in the 1920s, cost too much for most people.</span> Cooling for human comfort, rather than industrial need, really took off when three air conditioners were installed in the J.L. Hudson Department Store in Detroit, Michigan. People crowded into the shop to experience the new invention. The fashion spread from department stores to cinemas, whose income rose steeply as a result of the comfort they provided.`,
+          `<span class="ev-span" data-ev="ac-3">To start with, money-conscious employers regarded air conditioning as a luxury. They considered that if they were paying people to work, they should not be paying for them to be comfortable as well.</span> <span class="ev-span" data-ev="ac-4">So in the 1940s and ’50s, the industry started putting out a different message about its product: according to their research, installing air conditioning increased productivity amongst employees.</span> They found that typists increased their output by 24% when transferred from a regular office to a cooled one. Another study into office working conditions, which was carried out in the late ’50s, showed that the majority of companies cited air conditioning as the single most important contributor to efficiency in offices.`,
+          `However, air conditioning has its critics. <span class="ev-span" data-ev="ac-5">Jed Brown, an environmentalist, complains that air conditioning is a factor in global warming. Unfortunately, he adds, because air conditioning leads to higher temperatures, people have to use it even more. However, he admits that it provides a healthier environment for many people in the heat of summer.</span>`
+        ],
+        questions: [
+          { num: 1, type: "mcq", q: "When Willis Carrier invented air conditioning, his aim was to", options: { A: "make workers feel cooler.", B: "produce more attractive paper.", C: "set up a new business.", D: "solve problems in a factory." }, ans: "D", quote: "At a Brooklyn printing plant, fluctuations in heat and moisture were causing the size of the printing paper to keep changing slightly, making it hard to align different colours.", exp: "Carrier phát minh ra máy điều hòa nhằm giải quyết vấn đề dao động nhiệt và độ ẩm tại một nhà máy in ở Brooklyn." },
+          { num: 2, type: "mcq", q: "Home air conditioners were not popular at first because they were", options: { A: "too big and expensive.", B: "not considered necessary.", C: "too inefficient.", D: "complicated to use." }, ans: "A", quote: "its size, similar to that of an early computer, meant it took up too much space... and later models... cost too much for most people.", exp: "Ban đầu máy gia đình không phổ biến vì quá lớn và giá quá đắt." },
+          { num: 3, type: "mcq", q: "Employers refused to put air conditioning in workplaces at first because they", options: { A: "could not afford to pay for it.", B: "thought it was more suitable for cinemas.", C: "did not want to spend money improving working conditions.", D: "thought people would not work so hard in comfortable conditions." }, ans: "C", quote: "They considered that if they were paying people to work, they should not be paying for them to be comfortable as well.", exp: "Giới chủ không muốn tốn tiền chi trả cho sự thoải mái (cải thiện điều kiện làm việc)." },
+          { num: 4, type: "mcq", q: "What was the purpose of the research done in the 1940s and ’50s?", options: { A: "to make office workers produce more", B: "to compare different types of air conditioner", C: "to persuade businesses to buy air conditioners", D: "to encourage employees to change offices" }, ans: "C", quote: "according to their research, installing air conditioning increased productivity amongst employees.", exp: "Mục đích nghiên cứu là thuyết phục doanh nghiệp mua máy vì nó tăng năng suất." },
+          { num: 5, type: "mcq", q: "What does Jed Brown say about air conditioning?", options: { A: "In future, everyone will need it.", B: "Turning it off will not reduce global warming.", C: "It can seriously damage people’s health.", D: "It is good for people, but bad for the environment." }, ans: "D", quote: "complains that air conditioning is a factor in global warming... However, he admits that it provides a healthier environment for many people in the heat of summer.", exp: "Tốt cho con người vào mùa hè nhưng góp phần gây nóng lên toàn cầu." }
+        ]
+      },
+      rubik: {
+        id: "rubik",
+        tabLabel: "Reading 2: Rubik's Cube",
+        title: "Rubik’s Cube",
+        subtitle: "How the puzzle achieved success",
+        ref: "Unit 4 • Reading 2",
+        instruction: "Summary Completion (Q1–7): Choose NO MORE THAN TWO WORDS from the passage for each answer.",
+        tipsTitle: "💡 Tips làm dạng bài Summary Completion (Tiếng Việt)",
+        teacherNote: "• <strong>Bẫy dễ sai:</strong> Câu 1 viết hoa <em>Magic Cube</em>; Câu 4 chỉ điền <em>interior</em> (không điền <em>rounded interior</em> vì đề có sẵn <em>is shaped</em>).",
+        illustration: `<svg viewBox="0 0 640 135" class="w-full h-auto max-h-36 block" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="deskGrad" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#F1F5F9"/><stop offset="100%" stop-color="#E2E8F0"/></linearGradient></defs><rect width="640" height="135" fill="url(#deskGrad)"/><polygon points="0,104 640,104 640,135 0,135" fill="#CBD5E1"/><ellipse cx="320" cy="112" rx="76" ry="12" fill="#94A3B8" opacity="0.45"/><g transform="translate(270,12)"><polygon points="50,0 100,24 50,48 0,24" fill="#FDE047" stroke="#1E293B" stroke-width="2"/><polygon points="50,8 66,16 50,24 34,16" fill="#EF4444" stroke="#1E293B" stroke-width="1"/><polygon points="66,16 82,24 66,32 50,24" fill="#FFFFFF" stroke="#1E293B" stroke-width="1"/><polygon points="18,24 34,16 50,24 34,32" fill="#22C55E" stroke="#1E293B" stroke-width="1"/><polygon points="0,24 50,48 50,96 0,72" fill="#2563EB" stroke="#1E293B" stroke-width="2"/><polygon points="4,34 22,43 22,59 4,50" fill="#F97316" stroke="#1E293B" stroke-width="1"/><polygon points="26,45 45,54 45,70 26,61" fill="#FACC15" stroke="#1E293B" stroke-width="1"/><polygon points="100,24 50,48 50,96 100,72" fill="#DC2626" stroke="#1E293B" stroke-width="2"/><polygon points="55,54 74,45 74,61 55,70" fill="#FFFFFF" stroke="#1E293B" stroke-width="1"/><polygon points="78,43 96,34 96,50 78,59" fill="#16A34A" stroke="#1E293B" stroke-width="1"/></g><path d="M242 52 Q218 68 242 84" stroke="#006D77" stroke-width="3" fill="none" stroke-linecap="round"/><polygon points="242,84 233,82 239,74" fill="#006D77"/><path d="M398 52 Q422 68 398 84" stroke="#006D77" stroke-width="3" fill="none" stroke-linecap="round"/><polygon points="398,84 407,82 401,74" fill="#006D77"/></svg>`,
+        tips: [
+          "Đọc kỹ đề bài để nắm rõ giới hạn từ: <strong>NO MORE THAN TWO WORDS</strong>.",
+          "Xác định <strong>từ loại cần điền</strong> dựa vào ngữ pháp quanh chỗ trống.",
+          "Đáp án xuất hiện theo <strong>đúng thứ tự</strong> trong bài đọc."
+        ],
+        paragraphs: [
+          `Erno Rubik first studied sculpture and then later architecture in Budapest, where he went on to become a teacher of interior design. <span class="ev-span" data-ev="rubik-1">It was while he was working as a teacher that he began the preliminary work on an invention that he called the ‘Magic Cube’.</span>`,
+          `Rubik was inspired by geometric puzzles such as the Chinese tangram, a puzzle consisting of various triangles, a square and a parallelogram which can be combined to create different shapes and figures. However, unlike the tangram, which is two-dimensional, Rubik was more interested in investigating how three-dimensional forms, such as the cube, could be moved and combined to produce other forms.`,
+          `<span class="ev-span" data-ev="rubik-2">His design consisted of a cube made up of layers of individual smaller cubes</span>, <span class="ev-span" data-ev="rubik-3">and each smaller cube could be turned in any direction except diagonally.</span> To ensure that the cubes could move independently, without falling apart, Rubik first attempted to join them together using elastic bands. However, this proved to be impossible, so <span class="ev-span" data-ev="rubik-4">Rubik then solved the problem by assembling them using a rounded interior.</span> This permitted them to move smoothly and easily. He experimented with different ways of marking the smaller cubes, but ended up with the simple solution of giving a different colour to each side. <span class="ev-span" data-ev="rubik-5">The object was to twist the layers of small cubes so that each side of the large cube was an identical colour.</span>`,
+          `Rubik took out a patent for the Cube in 1977 and started manufacturing it in the same year. The Cube came to the attention of a Hungarian businessman, Tibor Laczi, who then demonstrated it at the Nuremberg Toy Fair. When British toy expert Tom Kremer saw it, he thought it was amazing and he persuaded a manufacturer, Ideal Toys, to produce 1 million of them in 1979. <span class="ev-span" data-ev="rubik-6">Ideal Toys renamed the Cube after the toy’s inventor</span>, and in 1980, Rubik’s Cube was shown at toy fairs all over the world. It won that year’s prize in Germany for Best Puzzle. <span class="ev-span" data-ev="rubik-7">Rubik’s Cube is believed to be the world’s best-selling puzzle; since its invention, more than 300 million Cubes have been sold worldwide.</span>`
+        ],
+        questions: [
+          { num: 1, type: "fill", q: "Originally named the __________", ans: ["Magic Cube"], quote: "an invention that he called the ‘Magic Cube’.", exp: "Tên ban đầu do Ernő Rubik đặt là 'Magic Cube'." },
+          { num: 2, type: "fill", q: "Rubik’s Cube consists of a number of smaller cubes organised in __________.", ans: ["layers"], quote: "made up of layers of individual smaller cubes", exp: "Sắp xếp thành từng lớp (layers)." },
+          { num: 3, type: "fill", q: "The smaller cubes can be twisted in almost any way, though not __________.", ans: ["diagonally"], quote: "turned in any direction except diagonally.", exp: "Ngoại trừ theo đường chéo (diagonally)." },
+          { num: 4, type: "fill", q: "The Cube’s __________ is shaped in a way that allows the smaller cubes to move smoothly.", ans: ["interior"], quote: "assembling them using a rounded interior.", exp: "Phần lõi bên trong (interior)." },
+          { num: 5, type: "fill", q: "the colours on the sides of the large cube are __________.", ans: ["identical"], quote: "each side of the large cube was an identical colour.", exp: "Màu giống hệt nhau (identical)." },
+          { num: 6, type: "fill", q: "The manufacturers of the puzzle changed the name of the Cube to the name of its __________.", ans: ["inventor"], quote: "Ideal Toys renamed the Cube after the toy’s inventor", exp: "Tên người phát minh (inventor)." },
+          { num: 7, type: "fill", q: "It has now sold more than any other __________ in the world.", ans: ["puzzle"], quote: "Rubik’s Cube is believed to be the world’s best-selling puzzle", exp: "Trò giải đố (puzzle)." }
+        ]
+      },
+      bee: {
+        id: "bee",
+        tabLabel: "Reading 3: European bee-eater (p. 49)",
+        title: "The life of the European bee-eater",
+        subtitle: "A brilliant movement of colour as it catches its food in the air",
+        ref: "Unit 5 • p. 49",
+        instruction: "Q1–8: NO MORE THAN TWO WORDS from the passage. Q9–12: TRUE / FALSE / NOT GIVEN.",
+        tipsTitle: "💡 Tips làm Sentence Completion & True/False/Not Given (Tiếng Việt)",
+        teacherNote: "• <strong>Bẫy dễ sai:</strong> Câu 11 yêu cầu tổng hợp 2 ý (<em>pesticides</em> &amp; <em>concrete-walled canals</em> = TRUE). Câu 12 khác biệt giữa <em>remove poison</em> và <em>immune to poison</em> (NOT GIVEN).",
+        illustration: `<svg viewBox="0 0 640 135" class="w-full h-auto max-h-36 block" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="beeSky" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#E0F2FE"/><stop offset="100%" stop-color="#ECFDF5"/></linearGradient></defs><rect width="640" height="135" fill="url(#beeSky)"/><path d="M0 92 Q150 58 320 88 T640 78 V135 H0 Z" fill="#86EFAC"/><path d="M0 106 Q210 86 430 108 T640 98 V135 H0 Z" fill="#38BDF8"/><path d="M470 86 Q530 78 600 88 L600 104 Q530 98 470 102 Z" fill="#D97706" opacity="0.6"/><ellipse cx="515" cy="94" rx="5" ry="4" fill="#451A03"/><ellipse cx="555" cy="92" rx="6" ry="4.5" fill="#451A03"/><path d="M70 86 Q190 60 330 74" stroke="#78350F" stroke-width="6.5" fill="none" stroke-linecap="round"/><g transform="translate(230,28)"><polygon points="-8,30 -36,52 -12,24" fill="#0D9488"/><ellipse cx="18" cy="24" rx="24" ry="11" fill="#0D9488"/><path d="M2 18 Q18 6 34 18 Z" fill="#D97706"/><circle cx="38" cy="18" r="9.5" fill="#FDE047"/><path d="M32 14 Q40 12 46 18 Q38 19 32 18 Z" fill="#1E293B"/><polygon points="46,16 68,20 46,22" fill="#1E293B"/></g><g transform="translate(415,34)"><ellipse cx="0" cy="0" rx="6" ry="4" fill="#FACC15" stroke="#1E293B" stroke-width="1.2"/><ellipse cx="-2" cy="-5" rx="4" ry="2.5" fill="#FFFFFF" opacity="0.8"/></g><g transform="translate(448,54)"><ellipse cx="0" cy="0" rx="5" ry="3.5" fill="#FACC15" stroke="#1E293B" stroke-width="1.2"/><ellipse cx="-1" cy="-4" rx="3.5" ry="2" fill="#FFFFFF" opacity="0.8"/></g></svg>`,
+        tips: [
+          "<strong>Sentence Completion:</strong> Phân tích từ loại trước/sau chỗ trống (sau <em>because of / giới từ</em> là danh từ).",
+          "<strong>TRUE:</strong> Đồng ý với bài đọc. <strong>FALSE:</strong> Trái ngược bài đọc. <strong>NOT GIVEN:</strong> Không được đề cập."
+        ],
+        paragraphs: [
+          `<span class="ev-span" data-ev="bee-1">True to their name, bee-eaters eat bees (though their diet includes just about any flying insects).</span> <span class="ev-span" data-ev="bee-2">When the bird catches a bee, it returns to its tree to get rid of the bee’s poison, which it does very efficiently.</span> It hits the insect's head on one side of the branch, then rubs its body on the other. <span class="ev-span" data-ev="bee-12">The rubbing makes its prey harmless.</span>`,
+          `<span class="ev-span" data-ev="bee-9">European bee-eaters (Merops apiaster) form families that breed in the spring and summer across an area that extends from Spain to Kazakhstan.</span> <span class="ev-span" data-ev="bee-3">Farmland and river valleys provide huge numbers of insects.</span> Flocks of bee-eaters follow tractors as they work fields. When the birds come upon a beehive, they eat well - a researcher once found a hundred bees in the stomach of a bee-eater near a hive.`,
+          `European bees pass the winter by sleeping in their hives, which cuts off the bee-eater's main source of food. So, in late summer, bee-eaters begin a long, dangerous journey. <span class="ev-span" data-ev="bee-4">Massive flocks from Spain, France and northern Italy cross the Sahara Desert to their wintering grounds in West Africa. Bee-eaters from Hungary and other parts of Central and Eastern Europe cross the Mediterranean Sea and Arabian Desert to winter in southern Africa.</span> 'It's an extremely risky stratagem, this migration,' says C. Hilary Fry, a British ornithologist who has studied European bee-eaters for more than 45 years.`,
+          `<span class="ev-span" data-ev="bee-5">'At least 30 percent of the birds will be killed by predators before they make it back to Europe the following spring.'</span> In April, they return to Europe. <span class="ev-span" data-ev="bee-6">Birds build nests by digging tunnels in riverbanks.</span> They work for up to 20 days. By the end of the job, they've moved 15 to 26 pounds of soil - more than 80 times their weight.`,
+          `<span class="ev-span" data-ev="bee-7">The nesting season is a time when families help each other, and sons or uncles help feed their father's or brother's chicks as soon as they come out of their eggs.</span> The helpers benefit, too: parents with helpers can provide more food for chicks to continue the family line.`,
+          `It's a short, spectacular life. <span class="ev-span" data-ev="bee-10">European bee-eaters live for five to six years.</span> The difficulties of migration and avoiding predators along the way affect every bird. <span class="ev-span" data-ev="bee-8"><span class="ev-span" data-ev="bee-11">Bee-eaters today also find it harder to find food, as there are fewer insects around as a result of pesticides. Breeding sites are also disappearing, as rivers are turned into concrete-walled canals.</span></span>`
+        ],
+        questions: [
+          { num: 1, type: "fill", q: "Bee-eaters’ prey are bees and other __________.", ans: ["insects", "flying insects"], quote: "their diet includes just about any flying insects", exp: "Côn trùng biết bay (insects / flying insects)." },
+          { num: 2, type: "fill", q: "Bee-eaters need to remove the __________ from bees before eating them.", ans: ["poison"], quote: "get rid of the bee’s poison", exp: "Loại bỏ nọc độc (poison)." },
+          { num: 3, type: "fill", q: "There is plenty of food for bee-eaters on agricultural land and in __________.", ans: ["river valleys"], quote: "Farmland and river valleys provide huge numbers of insects.", exp: "Thung lũng sông (river valleys)." },
+          { num: 4, type: "fill", q: "Bee-eaters migrate to spend the winter in different parts of __________.", ans: ["Africa"], quote: "wintering grounds in West Africa... winter in southern Africa.", exp: "Châu Phi (Africa)." },
+          { num: 5, type: "fill", q: "Because of __________, almost one-third of bee-eaters do not survive migration.", ans: ["predators"], quote: "At least 30 percent of the birds will be killed by predators", exp: "Động vật săn mồi (predators)." },
+          { num: 6, type: "fill", q: "Bee-eaters make nests in __________, which they build themselves.", ans: ["tunnels"], quote: "Birds build nests by digging tunnels in riverbanks.", exp: "Các đường hầm (tunnels)." },
+          { num: 7, type: "fill", q: "When nesting, the __________ receive food from different family members.", ans: ["chicks"], quote: "sons or uncles help feed their father's or brother's chicks", exp: "Chim non (chicks)." },
+          { num: 8, type: "fill", q: "One problem for bee-eaters is __________, which have reduced the amount of food available.", ans: ["pesticides"], quote: "fewer insects around as a result of pesticides.", exp: "Thuốc trừ sâu (pesticides)." },
+          { num: 9, type: "tfng", q: "European bee-eaters give birth to their offspring in many places in Africa.", ans: "FALSE", quote: "breed in the spring and summer across an area that extends from Spain to Kazakhstan.", exp: "FALSE: Chúng sinh sản từ Tây Ban Nha đến Kazakhstan." },
+          { num: 10, type: "tfng", q: "The average lifespan of a European bee-eater is 10 – 12 years.", ans: "FALSE", quote: "European bee-eaters live for five to six years.", exp: "FALSE: Tuổi thọ trung bình là 5–6 năm." },
+          { num: 11, type: "tfng", q: "Bee-eaters’ food source and habitat are reducing due to human activities.", ans: "TRUE", quote: "fewer insects around as a result of pesticides. Breeding sites are also disappearing, as rivers are turned into concrete-walled canals.", exp: "TRUE: Thuốc trừ sâu và kênh bê tông do con người gây ra." },
+          { num: 12, type: "tfng", q: "Bee-eaters are immune to poison.", ans: "NOT GIVEN", quote: "The rubbing makes its prey harmless.", exp: "NOT GIVEN: Bài không nói chúng miễn nhiễm nọc độc." }
+        ]
+      },
+      city: {
+        id: "city",
+        tabLabel: "Reading 4: Friendliest City",
+        title: "The world’s friendliest city",
+        subtitle: "Social psychology study across 23 cities worldwide",
+        ref: "Table Completion",
+        instruction: "Complete the table. Choose ONE WORD from the passage for each answer.",
+        tipsTitle: "💡 Tips làm dạng bài Table Completion (Tiếng Việt)",
+        teacherNote: "• <strong>Gợi ý giảng:</strong> Nhấn mạnh kỹ năng nhận diện <em>paraphrase</em> (<em>be short of time = have little time</em>, <em>ignore = don't pay attention to</em>).",
+        illustration: `<svg viewBox="0 0 640 135" class="w-full h-auto max-h-36 block" xmlns="http://www.w3.org/2000/svg"><rect width="640" height="135" fill="#FFFBEB"/><rect x="28" y="34" width="68" height="72" rx="4" fill="#FDE68A" stroke="#D97706" stroke-width="1.5"/><rect x="108" y="20" width="84" height="86" rx="4" fill="#99F6E4" stroke="#0D9488" stroke-width="1.5"/><rect x="448" y="24" width="76" height="82" rx="4" fill="#BFDBFE" stroke="#1D4ED8" stroke-width="1.5"/><rect x="536" y="42" width="72" height="64" rx="4" fill="#FED7AA" stroke="#EA580C" stroke-width="1.5"/><rect y="102" width="640" height="33" fill="#CBD5E1"/><rect x="240" y="102" width="24" height="33" fill="#FFFFFF"/><rect x="288" y="102" width="24" height="33" fill="#FFFFFF"/><rect x="336" y="102" width="24" height="33" fill="#FFFFFF"/><rect x="384" y="102" width="24" height="33" fill="#FFFFFF"/><g transform="translate(292,58)"><circle cx="0" cy="0" r="8" fill="#1B365D"/><rect x="-7" y="9" width="14" height="24" rx="4" fill="#006D77"/><circle cx="28" cy="4" r="7.5" fill="#92400E"/><rect x="22" y="12" width="12" height="21" rx="4" fill="#B91C1C"/><path d="M7 16 L22 18" stroke="#1B365D" stroke-width="2.5" stroke-linecap="round"/></g></svg>`,
+        tips: [
+          "Đọc tiêu đề hàng ngang và cột dọc để nắm rõ cấu trúc thông tin của bảng.",
+          "Chú ý giới hạn từ: <strong>ONE WORD</strong>.",
+          "Tìm <strong>từ đồng nghĩa / paraphrase</strong>."
+        ],
+        paragraphs: [
+          `A team of social psychologists from California has spent six years studying the reactions of people in cities around the world to different situations. <span class="ev-span" data-ev="city-2">The results show that cities where people <em>have less money</em> generally have friendlier <em>populations</em>.</span> <span class="ev-span" data-ev="city-3">Rio de Janeiro in Brazil, which <em>is often known for</em> its crime, comes out top, and the capital of Malawi, Lilongwe, comes third.</span>`,
+          `But what makes one city friendlier than another? The psychologists from California State University say it has got more to do with environment than culture or nationality.`,
+          `They carried out a study into the way locals treated strangers in 23 cities around the world. The team conducted their research through a series of tests, where they dropped pens or pretended they were blind and needed help crossing the street.`,
+          `<span class="ev-span" data-ev="city-1">The study concludes that people are more helpful in cities with a more relaxed <em>way of life</em>.</span> While they were there, researchers received help in 93 percent of cases, and the percentage in Lilongwe was only a little lower. However, richer cities such as Amsterdam and New York are considered the least friendly. Inhabitants of Amsterdam helped the researchers in 53 percent of cases and in New York just 44 percent. <span class="ev-span" data-ev="city-4"><span class="ev-span" data-ev="city-5">The psychologists found that, in these cities, people tend to <em>be short of time</em>, so they hurry and often <em>ignore</em> strangers.</span></span>`
+        ],
+        questions: [
+          { num: 1, type: "fill", q: "Rio de Janeiro — positive: more __________ lifestyle", ans: ["relaxed"], quote: "cities with a more relaxed way of life.", exp: "Lối sống thoải mái hơn: relaxed." },
+          { num: 2, type: "fill", q: "Rio de Janeiro — negative: People don’t have so much __________", ans: ["money"], quote: "cities where people have less money", exp: "Ít tiền hơn: money." },
+          { num: 3, type: "fill", q: "Rio de Janeiro — negative: Has reputation for __________", ans: ["crime"], quote: "often known for its crime", exp: "Tội phạm: crime." },
+          { num: 4, type: "fill", q: "Amsterdam & New York — negative: People have little __________", ans: ["time"], quote: "tend to be short of time", exp: "Ít thời gian: time." },
+          { num: 5, type: "fill", q: "Amsterdam & New York — negative: don’t pay attention to __________", ans: ["strangers"], quote: "often ignore strangers.", exp: "Người lạ: strangers." }
+        ]
+      }
+    };
+
+    const STORAGE_KEY = "aies_ielts_4_5_tracker_v2";
+    let appState = loadState();
+    let currentReadingId = "ac";
+    let vocabFilterTopic = "All";
+    let vocabQuizItems = [];
+
+    function loadState() {
+      try {
+        const raw = localStorage.getItem(STORAGE_KEY);
+        if (raw) return JSON.parse(raw);
+      } catch (e) {}
+      return { studentName: "", history: [] };
+    }
+
+    function saveState() {
+      try { localStorage.setItem(STORAGE_KEY, JSON.stringify(appState)); } catch (e) {}
+      updateHeaderAndTracker();
+    }
+
+    function logAttempt(sectionName, correct, total) {
+      const pct = total > 0 ? Math.round((correct / total) * 100) : 0;
+      const existingCount = appState.history.filter(h => h.section === sectionName).length;
+      appState.history.unshift({
+        timestamp: new Date().toLocaleString("vi-VN"),
+        section: sectionName,
+        attempt: existingCount + 1,
+        scoreText: `${correct}/${total}`,
+        pct: pct
+      });
+      saveState();
+      showToast(`Đã lưu điểm: ${sectionName} — ${correct}/${total} (${pct}%)`);
+    }
+
+    function updateHeaderAndTracker() {
+      const name = appState.studentName || "Chưa nhập tên";
+      const totalAttempts = appState.history.length;
+      const best = totalAttempts > 0 ? Math.max(...appState.history.map(h => h.pct)) : 0;
+      const latest = totalAttempts > 0 ? `${appState.history[0].section} (${appState.history[0].scoreText})` : "Chưa có dữ liệu";
+
+      document.getElementById("headerStudentName").textContent = name;
+      document.getElementById("headerAttempts").textContent = totalAttempts;
+      document.getElementById("headerBestScore").textContent = `${best}%`;
+
+      document.getElementById("statName").textContent = name;
+      document.getElementById("statAttempts").textContent = totalAttempts;
+      document.getElementById("statBest").textContent = `${best}%`;
+      document.getElementById("statLatest").textContent = latest;
+
+      const tbody = document.getElementById("historyTableBody");
+      if (totalAttempts === 0) {
+        tbody.innerHTML = `<tr><td colspan="5" class="p-6 text-center text-slate-400">Chưa có lịch sử làm bài. Hãy hoàn thành một bài kiểm tra ở tab Từ Vựng, Reading hoặc Listening!</td></tr>`;
+      } else {
+        tbody.innerHTML = appState.history.map(h => `
+          <tr class="hover:bg-slate-50">
+            <td class="p-3 text-slate-500 whitespace-nowrap">${h.timestamp}</td>
+            <td class="p-3 font-semibold text-navy">${h.section}</td>
+            <td class="p-3 text-center"><span class="px-2 py-0.5 rounded-full bg-slate-100 text-slate-700 font-bold text-xs">#${h.attempt}</span></td>
+            <td class="p-3 text-center font-bold">${h.scoreText}</td>
+            <td class="p-3 text-center">
+              <span class="px-2.5 py-0.5 rounded-full text-xs font-extrabold ${h.pct >= 80 ? 'bg-emerald-light text-emerald-700' : h.pct >= 50 ? 'bg-amber-light text-amber-800' : 'bg-crimson-light text-crimson'}">${h.pct}%</span>
+            </td>
+          </tr>
+        `).join("");
+      }
+    }
+
+    function openLoginModal() {
+      document.getElementById("studentNameInput").value = appState.studentName || "";
+      document.getElementById("loginError").classList.add("hidden");
+      const m = document.getElementById("loginModal");
+      m.classList.remove("hidden");
+      m.classList.add("flex");
+      setTimeout(() => document.getElementById("studentNameInput").focus(), 100);
+    }
+
+    function saveStudentName() {
+      const val = document.getElementById("studentNameInput").value.trim();
+      if (!val) { document.getElementById("loginError").classList.remove("hidden"); return; }
+      appState.studentName = val;
+      saveState();
+      const m = document.getElementById("loginModal");
+      m.classList.add("hidden");
+      m.classList.remove("flex");
+      showToast(`Chào mừng ${val} đến với AIES!`);
+    }
+
+    function showToast(msg) {
+      const t = document.getElementById("toast");
+      t.textContent = msg;
+      t.classList.remove("hidden");
+      clearTimeout(window._toastTimer);
+      window._toastTimer = setTimeout(() => t.classList.add("hidden"), 3000);
+    }
+
+    function toggleElement(id) { document.getElementById(id).classList.toggle("hidden"); }
+
+    function switchTab(tabId) {
+      document.querySelectorAll(".tab-panel").forEach(p => p.classList.add("hidden"));
+      document.getElementById("tab-" + tabId).classList.remove("hidden");
+      document.querySelectorAll(".tab-btn").forEach(b => {
+        b.className = b.dataset.tab === tabId
+          ? "tab-btn whitespace-nowrap px-3.5 sm:px-4 py-2 rounded-t-xl font-semibold text-xs sm:text-sm transition cursor-pointer bg-slatebg text-navy shadow-sm"
+          : "tab-btn whitespace-nowrap px-3.5 sm:px-4 py-2 rounded-t-xl font-semibold text-xs sm:text-sm transition cursor-pointer bg-white/10 text-blue-100 hover:bg-white/20";
+      });
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    }
+
+    function switchListening(which) {
+      const isDubai = which === "dubai";
+      document.getElementById("listening-dubai").classList.toggle("hidden", !isDubai);
+      document.getElementById("listening-animal").classList.toggle("hidden", isDubai);
+      document.getElementById("lBtn-dubai").className = isDubai
+        ? "px-4 py-2 rounded-xl text-xs sm:text-sm font-bold bg-navy text-white shadow-sm cursor-pointer transition"
+        : "px-4 py-2 rounded-xl text-xs sm:text-sm font-bold bg-slate-100 text-slate-700 hover:bg-slate-200 cursor-pointer transition";
+      document.getElementById("lBtn-animal").className = !isDubai
+        ? "px-4 py-2 rounded-xl text-xs sm:text-sm font-bold bg-navy text-white shadow-sm cursor-pointer transition"
+        : "px-4 py-2 rounded-xl text-xs sm:text-sm font-bold bg-slate-100 text-slate-700 hover:bg-slate-200 cursor-pointer transition";
+    }
+
+    function speakWord(text, lang) {
+      if (!("speechSynthesis" in window)) { showToast("Trình duyệt không hỗ trợ đọc âm thanh."); return; }
+      window.speechSynthesis.cancel();
+      const utter = new SpeechSynthesisUtterance(text);
+      utter.lang = lang;
+      utter.rate = 0.9;
+      window.speechSynthesis.speak(utter);
+    }
+
+    function initVocab() {
+      const topics = ["All", "Air Conditioning", "Rubik's Cube", "Bee-eater", "Friendliest City", "Dubai Palm Apartments", "Animal World"];
+      document.getElementById("vocabTotalCount").textContent = VOCAB_DATA.length;
+      document.getElementById("vocabFilters").innerHTML = topics.map(t => `
+        <button onclick="filterVocab('${t.replace(/'/g, "\\'")}')" data-vtopic="${t}"
+          class="v-filter px-3 py-1.5 rounded-full text-xs font-bold transition cursor-pointer ${t === 'All' ? 'bg-navy text-white' : 'bg-slate-100 text-slate-600 hover:bg-slate-200'}">
+          ${t === 'All' ? 'Tất cả (' + VOCAB_DATA.length + ')' : t}
+        </button>
+      `).join("");
+      renderVocabCards();
+      renderListeningVocab();
+      generateVocabQuiz();
+    }
+
+    function filterVocab(topic) {
+      vocabFilterTopic = topic;
+      document.querySelectorAll(".v-filter").forEach(b => {
+        b.className = b.dataset.vtopic === topic
+          ? "v-filter px-3 py-1.5 rounded-full text-xs font-bold transition cursor-pointer bg-navy text-white"
+          : "v-filter px-3 py-1.5 rounded-full text-xs font-bold transition cursor-pointer bg-slate-100 text-slate-600 hover:bg-slate-200";
+      });
+      renderVocabCards();
+    }
+
+    function renderVocabCards() {
+      const list = vocabFilterTopic === "All" ? VOCAB_DATA : VOCAB_DATA.filter(v => v.topic === vocabFilterTopic);
+      document.getElementById("vocabCardsView").innerHTML = list.map(v => `
+        <article class="bg-white rounded-2xl shadow-sm border border-slate-200 p-4 flex flex-col justify-between hover:shadow-md transition">
+          <div>
+            <div class="flex items-start justify-between gap-2 mb-1">
+              <h3 class="font-display font-extrabold text-lg text-navy">${v.word}</h3>
+              <span class="text-[10px] font-bold uppercase px-2 py-0.5 rounded-full bg-teal-light text-teal whitespace-nowrap">${v.topic}</span>
+            </div>
+            <p class="text-xs font-semibold text-slate-400 italic mb-2">${v.pos}</p>
+            <p class="text-sm font-bold text-emerald-700 bg-emerald-light/70 px-3 py-1.5 rounded-lg mb-3">🇻🇳 ${v.vi}</p>
+            <div class="flex flex-wrap gap-2 mb-3">
+              <button onclick="speakWord('${v.word.replace(/'/g, "\\'")}', 'en-GB')" class="flex-1 min-w-[115px] px-2.5 py-1.5 rounded-lg bg-blue-50 hover:bg-blue-100 text-navy text-xs font-semibold border border-blue-200 cursor-pointer transition text-left">
+                🔊 <strong>UK</strong> <span class="font-normal text-[11px] block text-slate-600">${v.uk}</span>
+              </button>
+              <button onclick="speakWord('${v.word.replace(/'/g, "\\'")}', 'en-US')" class="flex-1 min-w-[115px] px-2.5 py-1.5 rounded-lg bg-amber-light hover:bg-amber-100 text-amber-900 text-xs font-semibold border border-amber-200 cursor-pointer transition text-left">
+                🔊 <strong>US</strong> <span class="font-normal text-[11px] block text-slate-600">${v.us}</span>
+              </button>
+            </div>
+          </div>
+          <p class="text-xs text-slate-600 leading-relaxed pt-2 border-t border-slate-100 italic">“${v.example}”</p>
+        </article>
+      `).join("");
+    }
+
+    function renderListeningVocab() {
+      const list = VOCAB_DATA.filter(v => v.topic === "Animal World");
+      document.getElementById("listeningVocabGrid").innerHTML = list.map(v => `
+        <div class="p-3 rounded-xl bg-slate-50 border border-slate-200">
+          <div class="flex items-center justify-between">
+            <strong class="text-navy text-sm">${v.word}</strong>
+            <span class="text-[10px] text-slate-400 italic">${v.pos}</span>
+          </div>
+          <p class="text-xs text-teal font-semibold mt-0.5">${v.vi}</p>
+          <div class="flex gap-1.5 mt-2">
+            <button onclick="speakWord('${v.word}', 'en-GB')" class="px-2 py-0.5 rounded bg-white border border-slate-300 text-[10px] font-bold hover:bg-blue-50 cursor-pointer">🔊 UK</button>
+            <button onclick="speakWord('${v.word}', 'en-US')" class="px-2 py-0.5 rounded bg-white border border-slate-300 text-[10px] font-bold hover:bg-amber-50 cursor-pointer">🔊 US</button>
+          </div>
+        </div>
+      `).join("");
+    }
+
+    function setVocabMode(mode) {
+      const isCards = mode === "cards";
+      document.getElementById("vocabCardsView").classList.toggle("hidden", !isCards);
+      document.getElementById("vocabFilters").classList.toggle("hidden", !isCards);
+      document.getElementById("vocabQuizView").classList.toggle("hidden", isCards);
+      document.getElementById("vocabModeCardsBtn").className = isCards
+        ? "px-4 py-2 rounded-xl font-bold text-sm bg-teal text-white shadow-sm cursor-pointer transition"
+        : "px-4 py-2 rounded-xl font-bold text-sm bg-slate-100 text-slate-700 hover:bg-slate-200 cursor-pointer transition";
+      document.getElementById("vocabModeQuizBtn").className = !isCards
+        ? "px-4 py-2 rounded-xl font-bold text-sm bg-amber-500 text-white shadow-sm cursor-pointer transition"
+        : "px-4 py-2 rounded-xl font-bold text-sm bg-amber-100 text-amber-900 hover:bg-amber-200 cursor-pointer transition";
+    }
+
+    function generateVocabQuiz() {
+      const shuffled = [...VOCAB_DATA].sort(() => 0.5 - Math.random()).slice(0, 10);
+      vocabQuizItems = shuffled.map((item, idx) => {
+        const distractors = VOCAB_DATA.filter(x => x.word !== item.word).sort(() => 0.5 - Math.random()).slice(0, 3);
+        const options = [item.vi, ...distractors.map(d => d.vi)].sort(() => 0.5 - Math.random());
+        return { num: idx + 1, item, options };
+      });
+      document.getElementById("vocabQuizScoreBadge").classList.add("hidden");
+      document.getElementById("vocabQuizContainer").innerHTML = vocabQuizItems.map(q => `
+        <div class="p-4 rounded-xl border border-slate-200 bg-slate-50/60" id="vq-card-${q.num}">
+          <p class="font-bold text-navy text-sm mb-2">
+            Câu ${q.num}: Từ <span class="text-teal text-base">“${q.item.word}”</span> (${q.item.pos}) có nghĩa tiếng Việt là gì?
+            <button onclick="speakWord('${q.item.word.replace(/'/g, "\\'")}', 'en-GB')" class="ml-1 text-xs font-normal text-blue-700 underline cursor-pointer">🔊 nghe</button>
+          </p>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-2">
+            ${q.options.map(opt => `
+              <label class="flex items-center gap-2 p-2.5 rounded-lg bg-white border border-slate-200 hover:border-teal cursor-pointer text-sm">
+                <input type="radio" name="vq-${q.num}" value="${opt.replace(/"/g, '&quot;')}" class="accent-teal" />
+                <span>${opt}</span>
+              </label>
+            `).join("")}
+          </div>
+          <div id="vq-fb-${q.num}" class="hidden mt-2 text-xs font-semibold"></div>
+        </div>
+      `).join("");
+    }
+
+    function checkVocabQuiz() {
+      let score = 0;
+      vocabQuizItems.forEach(q => {
+        const selected = document.querySelector(`input[name="vq-${q.num}"]:checked`);
+        const fb = document.getElementById(`vq-fb-${q.num}`);
+        const card = document.getElementById(`vq-card-${q.num}`);
+        fb.classList.remove("hidden");
+        if (selected && selected.value === q.item.vi) {
+          score++;
+          card.className = "p-4 rounded-xl border-2 border-emerald bg-emerald-light/40";
+          fb.className = "mt-2 text-xs font-bold text-emerald-700";
+          fb.textContent = `✅ Chính xác! ${q.item.word} = ${q.item.vi}.`;
+        } else {
+          card.className = "p-4 rounded-xl border-2 border-crimson bg-crimson-light/40";
+          fb.className = "mt-2 text-xs font-bold text-crimson";
+          fb.textContent = `❌ Chưa đúng. Đáp án đúng là: "${q.item.vi}".`;
+        }
+      });
+      const badge = document.getElementById("vocabQuizScoreBadge");
+      badge.classList.remove("hidden");
+      badge.className = `px-4 py-2 rounded-xl font-extrabold text-sm ${score >= 7 ? 'bg-emerald-light text-emerald-800' : 'bg-amber-light text-amber-900'}`;
+      badge.textContent = `Kết quả: ${score}/10 (${score * 10}%)`;
+      logAttempt("Vocab Quiz (IELTS 4.0–5.0)", score, 10);
+    }
+
+    function initReading() {
+      document.getElementById("readingSelector").innerHTML = Object.values(READINGS).map(r => `
+        <button onclick="loadReading('${r.id}')" data-rid="${r.id}"
+          class="r-sel-btn px-3.5 py-2 rounded-xl text-xs sm:text-sm font-bold transition cursor-pointer ${r.id === currentReadingId ? 'bg-navy text-white shadow-sm' : 'bg-slate-100 text-slate-700 hover:bg-slate-200'}">
+          ${r.tabLabel}
+        </button>
+      `).join("");
+      loadReading(currentReadingId);
+    }
+
+    function loadReading(id) {
+      currentReadingId = id;
+      const r = READINGS[id];
+      document.querySelectorAll(".r-sel-btn").forEach(b => {
+        b.className = b.dataset.rid === id
+          ? "r-sel-btn px-3.5 py-2 rounded-xl text-xs sm:text-sm font-bold transition cursor-pointer bg-navy text-white shadow-sm"
+          : "r-sel-btn px-3.5 py-2 rounded-xl text-xs sm:text-sm font-bold transition cursor-pointer bg-slate-100 text-slate-700 hover:bg-slate-200";
+      });
+      document.getElementById("readingTipsTitle").textContent = r.tipsTitle;
+      document.getElementById("readingTipsBody").innerHTML = r.tips.map(t => `<p>• ${t}</p>`).join("");
+      document.getElementById("passageTitle").textContent = r.title;
+      document.getElementById("passageSubtitle").textContent = r.subtitle;
+      document.getElementById("passageRefBadge").textContent = r.ref;
+      document.getElementById("passageIllustration").innerHTML = r.illustration || "";
+      document.getElementById("passageBody").innerHTML = r.paragraphs.map(p => `<p>${p}</p>`).join("");
+      document.getElementById("readingTeacherNote").innerHTML = `<p class="font-extrabold uppercase tracking-wider text-purple-800">👩‍🏫 Ghi chú Giáo viên (Chỉ hiển thị ở Teacher Mode)</p><p>${r.teacherNote || ""}</p>`;
+      document.getElementById("questionsHeader").textContent = `Questions (1–${r.questions.length})`;
+      document.getElementById("questionsInstruction").textContent = r.instruction;
+      document.getElementById("readingScoreTop").classList.add("hidden");
+      document.getElementById("readingResultMsg").textContent = "";
+
+      document.getElementById("questionsBody").innerHTML = r.questions.map(q => {
+        let inputHtml = "";
+        if (q.type === "mcq") {
+          inputHtml = `<div class="space-y-1.5 mt-2">` + Object.entries(q.options).map(([k, v]) => `
+            <label class="flex items-start gap-2 p-2 rounded-lg border border-slate-200 bg-white hover:border-teal cursor-pointer text-sm">
+              <input type="radio" name="rq-${q.num}" value="${k}" class="mt-1 accent-teal" />
+              <span><strong>${k}.</strong> ${v}</span>
+            </label>
+          `).join("") + `</div>`;
+        } else if (q.type === "tfng") {
+          inputHtml = `<div class="flex flex-wrap gap-2 mt-2">` + ["TRUE", "FALSE", "NOT GIVEN"].map(opt => `
+            <label class="flex items-center gap-1.5 px-3 py-1.5 rounded-lg border border-slate-200 bg-white hover:border-teal cursor-pointer text-xs font-bold">
+              <input type="radio" name="rq-${q.num}" value="${opt}" class="accent-teal" />
+              <span>${opt}</span>
+            </label>
+          `).join("") + `</div>`;
+        } else {
+          inputHtml = `<input type="text" data-rq="${q.num}" placeholder="Nhập đáp án..." class="mt-2 w-full sm:w-64 px-3 py-2 rounded-lg border border-slate-300 focus:border-teal focus:outline-none text-sm font-semibold" />`;
+        }
+        return `
+          <div id="rq-card-${q.num}" onclick="focusEvidence('${r.id}-${q.num}', ${q.num})" class="p-4 rounded-xl border border-slate-200 bg-slate-50/50 transition cursor-pointer">
+            <div class="flex items-start justify-between gap-2">
+              <p class="text-sm font-bold text-navy"><span class="inline-block bg-navy text-white text-xs px-2 py-0.5 rounded-md mr-1.5">${q.num}</span>${q.q}</p>
+              <span id="rq-badge-${q.num}" class="hidden shrink-0 text-[11px] font-extrabold px-2 py-0.5 rounded-full"></span>
+            </div>
+            ${inputHtml}
+            <div id="rq-fb-${q.num}" class="hidden mt-3 p-3 rounded-lg bg-white border border-slate-200 text-xs leading-relaxed space-y-1"></div>
+          </div>
+        `;
+      }).join("");
+    }
+
+    function focusEvidence(evKey, qNum) {
+      document.querySelectorAll("[id^='rq-card-']").forEach(c => c.classList.remove("q-card-active"));
+      const card = document.getElementById(`rq-card-${qNum}`);
+      if (card) card.classList.add("q-card-active");
+      document.querySelectorAll(".ev-span").forEach(s => s.classList.remove("ev-focus"));
+      const span = document.querySelector(`.ev-span[data-ev="${evKey}"]`);
+      if (span) {
+        span.classList.add("ev-focus");
+        span.scrollIntoView({ behavior: "smooth", block: "center" });
+      }
+    }
+
+    function checkReadingAnswers() {
+      const r = READINGS[currentReadingId];
+      let correct = 0;
+      document.querySelectorAll(".ev-badge").forEach(b => b.remove());
+
+      r.questions.forEach(q => {
+        let userAns = "";
+        if (q.type === "mcq" || q.type === "tfng") {
+          const checked = document.querySelector(`input[name="rq-${q.num}"]:checked`);
+          userAns = checked ? checked.value : "";
+        } else {
+          const inp = document.querySelector(`input[data-rq="${q.num}"]`);
+          userAns = inp ? inp.value.trim() : "";
+        }
+        const isCorrect = Array.isArray(q.ans)
+          ? q.ans.some(a => a.toLowerCase() === userAns.toLowerCase())
+          : userAns.toUpperCase() === q.ans.toUpperCase();
+        if (isCorrect) correct++;
+
+        const badge = document.getElementById(`rq-badge-${q.num}`);
+        const card = document.getElementById(`rq-card-${q.num}`);
+        const fb = document.getElementById(`rq-fb-${q.num}`);
+        badge.classList.remove("hidden");
+        fb.classList.remove("hidden");
+
+        badge.className = isCorrect
+          ? "shrink-0 text-[11px] font-extrabold px-2 py-0.5 rounded-full bg-emerald-light text-emerald-700"
+          : "shrink-0 text-[11px] font-extrabold px-2 py-0.5 rounded-full bg-crimson-light text-crimson";
+        badge.textContent = isCorrect ? "ĐÚNG" : "SAI";
+        card.style.borderColor = isCorrect ? "#10B981" : "#EF4444";
+
+        const ansDisplay = Array.isArray(q.ans) ? q.ans[0] : q.ans;
+        fb.innerHTML = `
+          <p class="font-bold text-navy">Đáp án đúng: <span class="text-emerald-700">${ansDisplay}</span></p>
+          <p class="text-slate-600"><strong>Giải thích:</strong> ${q.exp}</p>
+          <p class="text-amber-900 bg-amber-light p-2 rounded border border-amber-200 italic"><strong>Dẫn chứng (đã highlight bên trái):</strong> “${q.quote}”</p>
+        `;
+
+        const evSpan = document.querySelector(`.ev-span[data-ev="${r.id}-${q.num}"]`);
+        if (evSpan) {
+          evSpan.classList.add("ev-highlighted");
+          const numBadge = document.createElement("span");
+          numBadge.className = "ev-badge";
+          numBadge.textContent = `Q${q.num}`;
+          evSpan.prepend(numBadge);
+        }
+      });
+
+      const total = r.questions.length;
+      const pct = Math.round((correct / total) * 100);
+      const topBadge = document.getElementById("readingScoreTop");
+      topBadge.classList.remove("hidden");
+      topBadge.textContent = `${correct}/${total} (${pct}%)`;
+      document.getElementById("readingResultMsg").innerHTML = `<span class="${pct >= 70 ? 'text-emerald-700' : 'text-amber-700'}">Điểm: ${correct}/${total} (${pct}%)</span>`;
+      logAttempt(`Reading: ${r.title}`, correct, total);
+    }
+
+    function resetCurrentReading() { loadReading(currentReadingId); }
+
+    function loadAudioFile(event, playerId) {
+      const file = event.target.files[0];
+      if (!file) return;
+      const url = URL.createObjectURL(file);
+      const player = document.getElementById(playerId);
+      player.src = url;
+      player.classList.remove("hidden");
+      showToast(`Đã tải file audio: ${file.name}`);
+    }
+
+    const DUBAI_ANS = {
+      1: ["leo blucher"],
+      2: ["blumengasse"],
+      3: ["4312 11057", "431211057"],
+      4: ["1st", "1", "first"],
+      5: ["nine days", "9 days"],
+      6: ["two hundred", "200"],
+      7: ["kitchen"],
+      8: ["sea", "the sea"],
+      9: ["quiet"],
+      10: ["parking space"]
+    };
+
+    function checkDubaiAnswers() {
+      let correct = 0;
+      for (let i = 1; i <= 10; i++) {
+        const inp = document.querySelector(`.d-input[data-dq="${i}"]`);
+        const fb = document.getElementById(`dfb-${i}`);
+        const val = inp.value.trim().toLowerCase().replace(/\s+/g, " ");
+        const isOk = DUBAI_ANS[i].some(a => a === val);
+        if (isOk) {
+          correct++;
+          inp.classList.remove("border-crimson", "bg-crimson-light");
+          inp.classList.add("border-emerald", "bg-emerald-light", "text-emerald-800");
+          fb.className = "text-xs mt-1 font-bold text-emerald-700";
+          fb.textContent = "✅ Chính xác";
+        } else {
+          inp.classList.remove("border-emerald", "bg-emerald-light", "text-emerald-800");
+          inp.classList.add("border-crimson", "bg-crimson-light", "text-crimson");
+          fb.className = "text-xs mt-1 font-bold text-crimson";
+          fb.textContent = `❌ Đáp án: ${DUBAI_ANS[i][0]}`;
+        }
+      }
+      const badge = document.getElementById("dubaiScoreBadge");
+      badge.classList.remove("hidden");
+      badge.className = `px-3 py-1.5 rounded-xl font-extrabold text-sm ${correct >= 7 ? 'bg-emerald-light text-emerald-800' : 'bg-amber-light text-amber-900'}`;
+      badge.textContent = `Điểm: ${correct}/10 (${correct * 10}%)`;
+      logAttempt("Listening: Dubai Palm Apartments (Track 03)", correct, 10);
+    }
+
+    function resetDubai() {
+      for (let i = 1; i <= 10; i++) {
+        const inp = document.querySelector(`.d-input[data-dq="${i}"]`);
+        const fb = document.getElementById(`dfb-${i}`);
+        inp.value = "";
+        inp.classList.remove("border-emerald", "bg-emerald-light", "text-emerald-800", "border-crimson", "bg-crimson-light", "text-crimson");
+        fb.textContent = "";
+      }
+      document.getElementById("dubaiScoreBadge").classList.add("hidden");
+    }
+
+    const LISTENING_ANS = {
+      1: ["insect house"],
+      2: ["lecture", "talk"],
+      3: ["great migration"],
+      4: ["cinema"],
+      5: ["wildlife"],
+      6: ["flying display", "display"],
+      7: ["3.45", "3:45"]
+    };
+
+    function checkListeningAnswers() {
+      let correct = 0;
+      for (let i = 1; i <= 7; i++) {
+        const inp = document.querySelector(`.l-input[data-lq="${i}"]`);
+        const fb = document.getElementById(`lfb-${i}`);
+        const val = inp.value.trim().toLowerCase();
+        const isOk = LISTENING_ANS[i].some(a => a === val);
+        if (isOk) {
+          correct++;
+          inp.className = "l-input w-36 px-2.5 py-1.5 border-2 border-emerald bg-emerald-light rounded-lg text-sm font-bold text-emerald-800";
+          fb.className = "text-xs mt-1 font-bold text-emerald-700";
+          fb.textContent = "✅ Chính xác";
+        } else {
+          inp.className = "l-input w-36 px-2.5 py-1.5 border-2 border-crimson bg-crimson-light rounded-lg text-sm font-bold text-crimson";
+          fb.className = "text-xs mt-1 font-bold text-crimson";
+          fb.textContent = `❌ Đáp án: ${LISTENING_ANS[i][0]}`;
+        }
+      }
+      const badge = document.getElementById("listeningScoreBadge");
+      badge.classList.remove("hidden");
+      badge.className = `px-3 py-1.5 rounded-xl font-extrabold text-sm ${correct >= 5 ? 'bg-emerald-light text-emerald-800' : 'bg-amber-light text-amber-900'}`;
+      badge.textContent = `Điểm: ${correct}/7 (${Math.round((correct/7)*100)}%)`;
+      logAttempt("Listening: Animal World (Track 27)", correct, 7);
+    }
+
+    function resetListening() {
+      for (let i = 1; i <= 7; i++) {
+        const inp = document.querySelector(`.l-input[data-lq="${i}"]`);
+        const fb = document.getElementById(`lfb-${i}`);
+        inp.value = "";
+        inp.className = "l-input w-36 px-2.5 py-1.5 border border-slate-300 rounded-lg focus:border-teal focus:outline-none text-sm font-semibold";
+        fb.textContent = "";
+      }
+      document.getElementById("listeningScoreBadge").classList.add("hidden");
+    }
+
+    const COLLOCATIONS = [
+      { word: "protect", ans: "P" },
+      { word: "damage", ans: "N" },
+      { word: "harm", ans: "N" },
+      { word: "save", ans: "P" },
+      { word: "help", ans: "P" },
+      { word: "pollute", ans: "N" }
+    ];
+
+    function initWriting() {
+      document.getElementById("collocationGrid").innerHTML = COLLOCATIONS.map(c => `
+        <div class="p-3 rounded-xl border border-slate-200 bg-slate-50 text-center" id="col-${c.word}">
+          <p class="font-bold text-navy text-sm mb-2">${c.word}</p>
+          <div class="flex justify-center gap-2">
+            <label class="px-2.5 py-1 rounded bg-white border border-slate-300 text-xs font-bold cursor-pointer"><input type="radio" name="col-${c.word}" value="P" class="accent-emerald mr-1">P</label>
+            <label class="px-2.5 py-1 rounded bg-white border border-slate-300 text-xs font-bold cursor-pointer"><input type="radio" name="col-${c.word}" value="N" class="accent-crimson mr-1">N</label>
+          </div>
+        </div>
+      `).join("");
+    }
+
+    function checkCollocations() {
+      let ok = 0;
+      COLLOCATIONS.forEach(c => {
+        const checked = document.querySelector(`input[name="col-${c.word}"]:checked`);
+        const box = document.getElementById(`col-${c.word}`);
+        if (checked && checked.value === c.ans) {
+          ok++;
+          box.className = "p-3 rounded-xl border-2 border-emerald bg-emerald-light text-center";
+        } else {
+          box.className = "p-3 rounded-xl border-2 border-crimson bg-crimson-light text-center";
+        }
+      });
+      document.getElementById("collocationResult").innerHTML = `<span class="${ok === 6 ? 'text-emerald-700' : 'text-amber-700'}">Đúng ${ok}/6 từ! (P: protect, save, help | N: damage, harm, pollute)</span>`;
+    }
+
+    function answerSample(part, choice) {
+      const fb = document.getElementById(part === "intro" ? "sampleIntroFeedback" : "sampleConclFeedback");
+      fb.classList.remove("hidden");
+      if (choice === "B") {
+        fb.className = "mt-3 p-3 rounded-xl text-sm bg-emerald-light border border-emerald text-emerald-900";
+        fb.innerHTML = part === "intro"
+          ? `✅ <strong>Chính xác! Sample B tốt hơn:</strong> Paraphrase tốt, nêu ví dụ cụ thể và thể hiện quan điểm rõ ràng.`
+          : `✅ <strong>Chính xác! Sample B tốt hơn:</strong> Tóm tắt đầy đủ cả hai câu hỏi và khẳng định quan điểm dứt khoát.`;
+      } else {
+        fb.className = "mt-3 p-3 rounded-xl text-sm bg-crimson-light border border-crimson text-crimson";
+        fb.innerHTML = part === "intro"
+          ? `❌ <strong>Chưa chính xác:</strong> Sample A lặp lại từ đề bài và chưa nêu rõ quan điểm. Hãy chọn <strong>Sample B</strong>!`
+          : `❌ <strong>Chưa chính xác:</strong> Sample A nêu quan điểm nước đôi. Hãy chọn <strong>Sample B</strong>!`;
+      }
+    }
+
+    function updateWordCounts() {
+      const c1 = document.getElementById("writingIntroInput").value.trim().split(/\s+/).filter(Boolean).length;
+      const c2 = document.getElementById("writingConclInput").value.trim().split(/\s+/).filter(Boolean).length;
+      document.getElementById("introWordCount").textContent = `${c1} words`;
+      document.getElementById("conclWordCount").textContent = `${c2} words`;
+    }
+
+    function saveWritingPractice() {
+      const intro = document.getElementById("writingIntroInput").value.trim();
+      const concl = document.getElementById("writingConclInput").value.trim();
+      const total = (intro + " " + concl).trim().split(/\s+/).filter(Boolean).length;
+      if (total < 5) { showToast("Hãy viết ít nhất vài từ trước khi lưu!"); return; }
+      document.getElementById("writingSaveStatus").textContent = `✅ Đã lưu bản nháp (${total} từ) lúc ${new Date().toLocaleTimeString("vi-VN")}`;
+      showToast(`Đã lưu bài viết (${total} từ)!`);
+    }
+
+    function copyProgressReport() {
+      const name = appState.studentName || "Học sinh";
+      const total = appState.history.length;
+      const best = total > 0 ? Math.max(...appState.history.map(h => h.pct)) : 0;
+      const lines = [
+        `BÁO CÁO LUYỆN TẬP IELTS 4.0–5.0 — AIES (Mr. Thành Long)`,
+        `Học sinh: ${name}`,
+        `Tổng số lần làm bài: ${total} | Điểm cao nhất: ${best}%`,
+        `--- Chi tiết gần nhất ---`,
+        ...appState.history.slice(0, 10).map(h => `• [${h.timestamp}] ${h.section} — Lần ${h.attempt}: ${h.scoreText} (${h.pct}%)`)
+      ].join("\n");
+      const ta = document.createElement("textarea");
+      ta.value = lines;
+      document.body.appendChild(ta);
+      ta.select();
+      document.execCommand("copy");
+      document.body.removeChild(ta);
+      showToast("📋 Đã copy báo cáo điểm! Dán vào Zalo gửi thầy Thành Long nhé.");
+    }
+
+    function clearHistory() {
+      appState.history = [];
+      saveState();
+      showToast("Đã xóa toàn bộ lịch sử làm bài.");
+    }
+
+    const TEACHER_PIN = "2026";
+    let isTeacherUnlocked = false;
+
+    function openTeacherModal() {
+      document.getElementById("teacherPinError").classList.add("hidden");
+      document.getElementById("teacherPinInput").value = "";
+      document.getElementById("teacherLockedForm").classList.toggle("hidden", isTeacherUnlocked);
+      document.getElementById("teacherUnlockedInfo").classList.toggle("hidden", !isTeacherUnlocked);
+      const m = document.getElementById("teacherModal");
+      m.classList.remove("hidden");
+      m.classList.add("flex");
+      if (!isTeacherUnlocked) setTimeout(() => document.getElementById("teacherPinInput").focus(), 100);
+    }
+
+    function closeTeacherModal() {
+      const m = document.getElementById("teacherModal");
+      m.classList.add("hidden");
+      m.classList.remove("flex");
+    }
+
+    function verifyTeacherPin() {
+      if (document.getElementById("teacherPinInput").value.trim() === TEACHER_PIN) {
+        isTeacherUnlocked = true;
+        document.body.classList.add("teacher-unlocked");
+        document.getElementById("teacherModeBtn").textContent = "🔓 Giáo viên (ON)";
+        document.getElementById("teacherModeBtn").className = "bg-purple-600 hover:bg-purple-700 text-white px-2.5 py-1 rounded-lg font-bold transition text-xs cursor-pointer";
+        closeTeacherModal();
+        showToast("Đã mở khóa Ghi chú Giáo viên!");
+      } else {
+        document.getElementById("teacherPinError").classList.remove("hidden");
+      }
+    }
+
+    function lockTeacherMode() {
+      isTeacherUnlocked = false;
+      document.body.classList.remove("teacher-unlocked");
+      document.getElementById("teacherModeBtn").textContent = "🔒 Giáo viên";
+      document.getElementById("teacherModeBtn").className = "bg-amber-500/20 hover:bg-amber-500/35 border border-amber-400/50 text-amber-200 px-2.5 py-1 rounded-lg font-bold transition text-xs cursor-pointer";
+      closeTeacherModal();
+      showToast("Đã khóa chế độ Giáo viên.");
+    }
+
+    window.addEventListener("DOMContentLoaded", () => {
+      initVocab();
+      initReading();
+      initWriting();
+      updateHeaderAndTracker();
+      if (!appState.studentName) openLoginModal();
+    });
+  </script>
+</body>
+</html>
